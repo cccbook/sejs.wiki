@@ -10,7 +10,7 @@
 
 ## 使用 lodash
 
-我們將從模仿 lodash 專案開始，透過 mocha 套件學習單元測試的方法。
+我們會從模仿 lodash 專案開始，透過 mocha 套件學習單元測試的方法。
 
 首先，請讀者先看看 lodash 這個專案，這是一個很受歡迎的 JavaScript 函式庫。
 
@@ -20,7 +20,7 @@
 
 * https://lodash.com/docs/4.17.10#chunk
 
-看懂這個專案後，請讀者寫個程式來使用這個專案，以下是一個使用 chunk 函數的範例。
+大致瞭解這個專案後，請讀者寫個程式來使用該專案，以下是一個使用 chunk 函數的範例。
 
 * https://github.com/cccbook/sejs/blob/master/01-test/00-uselodash/main.js
 
@@ -75,11 +75,11 @@ _.chunk(['a', 'b', 'c', 'd'], 3)= [ [ 'a', 'b', 'c' ], [ 'd' ] ]
 
 但是、這並不是我們這一章的重點，我們的重點是測試。
 
-為了要能測試，我們必須先撰寫《待測函數》，而 lodash 裡的 chunk 函數，就是我們的第一個模仿對象！
+為了要學習測試，我們必須先撰寫《待測函數》，而 lodash 裡的 chunk 函數，就是我們的第一個模仿對象！
 
 換言之、我們要請讀者模仿 lodash ，並創建一套自己的 lodash，然後再這個模放過程當中，逐漸引入 Node.js 軟體工程的基礎工具，讓大家透過模仿學會《軟體測試》。
 
-就我個人而言，模仿才是最快的學習方法！
+就我個人的想法，模仿才是最快的學習方法！
 
 ## 模仿 lodash
 
@@ -103,7 +103,7 @@ function chunk(array = [], n) {
 module.exports = chunk;
 ```
 
-當我們撰寫好這樣一個函數之後，一般學生的作法會是寫個主程式來測試它，像是這樣：
+寫好這樣一個函數之後，一般學生型的作法會是寫個主程式來使用它，像是這樣：
 
 * https://github.com/cccbook/ccclodash/blob/master/example/chunkEx.js
 
@@ -124,6 +124,8 @@ PS D:\course\sejsbook\project\ccclodash\example> node chunkEx.js
 chunk(['a', 'b', 'c', 'd'], 2)= [ [ 'a', 'b' ], [ 'c', 'd' ] ]
 chunk(['a', 'b', 'c', 'd'], 3)= [ [ 'a', 'b', 'c' ], [ 'd' ] ]
 ```
+
+如果肉眼檢查輸出結果是正確的，就認為程式是對的，否則就再修改！
 
 但是這樣的方式並不那麼正規，也不容易系統化，因為我們得一個一個去檢查結果是否正確，非常耗費眼力。
 
@@ -169,7 +171,7 @@ PS D:\course\sejsbook\project\ccclodash> mocha test/chunkTest.js
 
 * https://mochajs.org/
 
-裡面有像這樣的簡單範例，您可以試著寫下後進行測試，通常就會懂了！
+官網裡面有簡單的範例，您可以試著剪貼後進行測試，通常就會懂了！
 
 ```js
 var assert = require('assert');
@@ -182,7 +184,7 @@ describe('Array', function() {
 });
 ```
 
-現在、您應該已經知道單元測試該怎麼做了，輪到你了！
+現在、您應該知道單元測試該怎麼做了，輪到你了！
 
 > 習題 1. 請從 lodash 中挑出一個函數實作 (不可以是 chunk)，然後用 mocha 撰寫測試程式，直到測試通過為止！
 
@@ -223,7 +225,8 @@ TDD 裏的測試，通常採用 assert(...) 之類的敘述，這種語法並不
 
 Chai 套件包含了三種測試寫法，分別是 Should, Expect, Assert ，其中 Assert 屬於 TDD 的語法，而 Should, Expect 則屬於 BDD 的語法。
 
-![](https://cccbook.github.io/img/Chai.png)
+![Chai 套件的三種測試語法](https://cccbook.github.io/sejsimg/Chai.png)
+
 
 Should 語法比 Expect 語法更好寫，但是卻會覆寫修改待測物件，我比較不那麼喜歡，所以在此我們選擇用 Expect 來示範 BDD 語法。
 
