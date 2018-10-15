@@ -184,7 +184,115 @@ describe('Array', function() {
 
 現在、您應該已經知道單元測試該怎麼做了，輪到你了！
 
-## 習題
+> 習題 1. 請從 lodash 中挑出一個函數實作 (不可以是 chunk)，然後用 mocha 撰寫測試程式，直到測試通過為止！
 
-1. 請從 lodash 中挑出一個函數實作 (不可以是 chunk)，然後用 mocha 撰寫測試程式，直到測試通過為止！
+> 進階閱讀： [【單元測試】改變了我程式設計的思維方式](http://www.codedata.com.tw/java/unit-test-the-way-changes-my-programming)
 
+
+## TDD 測試驅動開發
+
+最近由於《敏捷軟體開發方法》的影響，TDD/BDD 變成一種重要的開發方式，很多專案都會使用 TDD/BDD 的開發方式，問題是：甚麼是 TDD/BDD 呢？
+
+TDD 的全名是 Test Driven Development, BDD 則是 Behavior Driven Development。
+
+但是光看名稱，是無法瞭解 TDD/BDD 之內涵的。
+
+簡單來說， TDD 是一種《測試導向》的系統開發方法，強調《先寫測試、再寫程式》，而不是傳統的《先寫好程式再想測試怎麼寫》！
+
+問題是、先寫測試有甚麼好處呢？
+
+如果你真正開始用 TDD 的方式，先寫測試再寫程式，那麼你就不會用那種《一下就跳入細節》的思考方式，而是先想清楚函數功能，函數的輸入與輸出之規定，長期下來你會發現這種方式蠻有幫助的。
+
+而且當我們先考量測試的時候，通常就會從整個系統的最高層開始想，一層一層的規格寫下來，這樣就有點《由上而下分析定義清楚》的感覺，等到函數規格清楚了，再開始寫程式，所以其實 TDD 會強迫你做系統分析，也不容易寫出一堆根本用不到的程式，而且還會讓你每個函數都確實被測試過，算是一舉數得的做法！
+
+為了讓同學們能真正體會 TDD 的好處，請採用 TDD 的方式完成下列習題。
+
+> 習題 2. 請從 lodash 中挑出第二個函數 (不可以是前面作過的)，然後先用 mocha 撰寫測試程式，接著再去實作該函數，反覆直到測試通過為止！
+
+> 進階閱讀 : [搞笑談軟工:關於BDD/TDD的三大誤解](http://teddy-chen-tw.blogspot.com/2014/09/bddtdd.html)
+
+## BDD 行為驅動開發
+
+BDD (Behavior Driven Development) 行為驅動開發，其實可以算是 TDD 的進化版，
+
+TDD 裏的測試，通常採用 assert(...) 之類的敘述，這種語法並不自然，通常只有程式人才會瞭解，一般人看到會很錯愕，因此才會發展出 BDD 這樣的 expect(...) 或 should(...) 語法，採用這種比較容易理解聽懂的語法撰寫測試規格，就稱為 BDD 行為驅動開發。
+
+為了讓同學們進一步體會 BDD，我們將引入另一個套件，那就是 chai ，官方網址如下：
+
+* https://www.chaijs.com/
+
+Chai 套件包含了三種測試寫法，分別是 Should, Expect, Assert ，其中 Assert 屬於 TDD 的語法，而 Should, Expect 則屬於 BDD 的語法。
+
+![](https://cccbook.github.io/img/Chai.png)
+
+Should 語法比 Expect 語法更好寫，但是卻會覆寫修改待測物件，我比較不那麼喜歡，所以在此我們選擇用 Expect 來示範 BDD 語法。
+
+以下是一個使用 BDD 語法的 Chai/Expect 範例，我用來測試自己仿製 lodash 套件的 concat 函數。
+
+* https://github.com/cccbook/ccclodash/blob/master/test/concatTest.js
+
+```js
+const expect = require('chai').expect
+const concat = require('../lib/concat')
+
+var array = [1]
+var other = concat(array, 2, [3], [[4]])
+
+describe('concat', function () {
+  it('concat(array, 2, [3], [[4]]) equalTo [1, 2, [3], [[4]]]', function () {
+    expect(other).to.deep.equal([1, 2, [3], [[4]]])
+    // assert.deepStrictEqual(other, [1, 2, 3, [4]])
+  })
+  it('concat(array, ....) will not modify array', function () {
+    expect(array).to.deep.equal([1])
+    // assert.deepStrictEqual(array, [1]);
+  })
+})
+```
+
+上面程式中使用 expect 語法，但是將 assert 語法以註解的行形式寫下，以方便讀者觀察其中的差異！
+
+
+然後我們再用 mocha 測試之
+
+```
+PS D:\course\sejs\project\ccclodash> mocha test/concatTest.js
+
+
+  concat
+    √ concat(array, 2, [3], [[4]]) equalTo [1, 2, [3], [[4]]]
+    √ concat(array, ....) will not modify array
+
+
+  2 passing (37ms)
+```
+
+對於《中文》使用者而言，很可能感覺不太出來這樣的 BDD 寫法有何特別好處，但是對於《英文》慣用者而言，BDD 寫法就像一般講話那樣，非常的親切易懂。
+
+為了讓讀者更容易體會英文使用者的感受，我們將上述程式改寫成《假想中文版》，如下所示：
+
+```js
+const expect = require('chai').expect
+const concat = require('../lib/concat')
+
+var array = [1]
+var other = concat(array, 2, [3], [[4]])
+
+describe('concat', function () {
+  it('concat(array, 2, [3], [[4]]) 完全等於 [1, 2, [3], [[4]]]', function () {
+    期望(other).完全.等於([1, 2, [3], [[4]]])
+  })
+  it('concat(array, ....) 不會修改 array', function () {
+    期望(array).完全.等於([1])
+  })
+})
+```
+
+這樣是不是感覺會很親切呢？ 這就是 BDD 的效用，特別是要和《非技術客戶》溝通的時候，會容易很多！
+
+現在您應該能理解 BDD 與 TDD 的差異了，又到了習題時間了，請練習一下 BDD 風格的測試寫法。
+
+
+> 習題 3. 請從 lodash 中挑出第三個函數 (不可以是前面作過的)，然後先用 mocha 撰寫 BDD 測試程式，接著再去實作該函數，反覆直到測試通過為止！
+
+> 進階閱讀 : [自動軟體測試、TDD 與 BDD](https://medium.com/@yurenju/%E8%87%AA%E5%8B%95%E8%BB%9F%E9%AB%94%E6%B8%AC%E8%A9%A6-tdd-%E8%88%87-bdd-464519672ac5)
