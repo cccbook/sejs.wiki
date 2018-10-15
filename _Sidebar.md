@@ -1,6 +1,6 @@
 ## [軟體工程](Home)
 
-01. [本書簡介](preface)
+01. [簡介](preface)
 02. [TDD 測試](test)
 03. [NPM 套件](npm)
 04. [GIT 合作](git)
