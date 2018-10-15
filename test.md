@@ -296,3 +296,33 @@ describe('concat', function () {
 > 習題 3. 請從 lodash 中挑出第三個函數 (不可以是前面作過的)，然後先用 mocha 撰寫 BDD 測試程式，接著再去實作該函數，反覆直到測試通過為止！
 
 > 進階閱讀 : [自動軟體測試、TDD 與 BDD](https://medium.com/@yurenju/%E8%87%AA%E5%8B%95%E8%BB%9F%E9%AB%94%E6%B8%AC%E8%A9%A6-tdd-%E8%88%87-bdd-464519672ac5)
+
+## 結語 
+
+在本章中，我們說明了《單元測試該怎麼作？》，並且進一步學習了《先寫測試、再寫程式》這種 TDD 測試驅動開發的作法，最後又說明了 TDD 的進化版 BDD 這種更自然的測試語法。
+
+就軟體工程的角度，單元測試是一定要作的，不進行測試會讓軟體開發
+變得非常危險，隨時都有可能整個系統掛點，或者因錯誤太多而無法繼續開發下去。
+
+TDD 的內涵，除了《先寫測試再寫程式》之外，其實可以用以下三項法則描述：
+
+1. 在編寫好失敗的單元測試之前，不要寫任何產品代碼。
+2. 只要有一個單元測試失敗了，就不要再寫測試代碼。無法通過編譯也是一種失敗。
+3. 產品代碼恰好能夠讓當前失敗的單元測試成功通過即可，不要多寫。
+
+這樣的做法和《先寫程式再寫測試》的方法相反，比較不會寫出沒用的代碼，而且寫程式的過程也會變得很不一樣，有很清楚的標準可以依循，那就是測試案例 (也就是規格)。
+
+但是對於是否要採用 TDD，則很多人有不同的意見，其中最著名的一篇文章是 David Heinemeier Hansson (DHH) 寫的，連結如下：
+
+* [TDD is dead. Long live testing.](http://david.heinemeierhansson.com/2014/tdd-is-dead-long-live-testing.html), By David Heinemeier Hansson on April 23, 2014
+
+由於 DHH 是著名的 Ruby 套件 Rail 的開發者，因此他的意見就特別被重視，但是天才的想法是很難套到一般人的身上的。
+
+我認為 DHH 真正想表達的是，別被 TDD 給綁住了，對於那些規格不那麼清楚，需要自由想像嘗試的時候，別總是將《先寫測試》作為教條，有時還是可以先寫程式再寫測試的，必須視情況而定。
+
+> 進階閱讀：
+> 1. [如何说服你的同事使用TDD](https://zhuanlan.zhihu.com/p/31662844)
+> 2. [THE PAIN OF DHH](http://my-codeworks.com/blog/the-pain-of-dhh), May 8, 2014 Rant
+> 3. [TDD isn't dead just because DHH can't do it ](https://news.ycombinator.com/item?id=7645852)
+> 4. [TDD is not Dead](https://medium.com/@allanmacgregor/tdd-is-not-dead-180da4e347fe), Allan MacGregor
+
