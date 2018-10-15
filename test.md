@@ -22,7 +22,7 @@
 
 大致瞭解這個專案後，請讀者寫個程式來使用該專案，以下是一個使用 chunk 函數的範例。
 
-* https://github.com/cccbook/sejs/blob/master/01-test/00-uselodash/main.js
+* https://github.com/cccbook/sejs/blob/master/example/01-test/00-uselodash/main.js
 
 ```js
 const _ = require('lodash')
@@ -225,7 +225,7 @@ TDD 裏的測試，通常採用 assert(...) 之類的敘述，這種語法並不
 
 Chai 套件包含了三種測試寫法，分別是 Should, Expect, Assert ，其中 Assert 屬於 TDD 的語法，而 Should, Expect 則屬於 BDD 的語法。
 
-![Chai 套件的三種測試語法](https://cccbook.github.io/sejsimg/Chai.png)
+![Chai 套件的三種測試語法](https://cccbook.github.io/sejs/docs/img/Chai.png)
 
 
 Should 語法比 Expect 語法更好寫，但是卻會覆寫修改待測物件，我比較不那麼喜歡，所以在此我們選擇用 Expect 來示範 BDD 語法。
@@ -315,7 +315,7 @@ TDD 的內涵，除了《先寫測試再寫程式》之外，其實可以用以�
 
 這樣的做法和《先寫程式再寫測試》的方法相反，比較不會寫出沒用的代碼，而且寫程式的過程也會變得很不一樣，有很清楚的標準可以依循，那就是測試案例 (也就是規格)。
 
-但是對於是否要採用 TDD，則很多人有不同的意見，其中最著名的一篇文章是 David Heinemeier Hansson (DHH) 寫的，連結如下：
+對於是否要採用 TDD，少數人有不同的意見，其中最著名的一篇文章是 David Heinemeier Hansson (DHH) 寫的，連結如下：
 
 * [TDD is dead. Long live testing.](http://david.heinemeierhansson.com/2014/tdd-is-dead-long-live-testing.html), By David Heinemeier Hansson on April 23, 2014
 
@@ -324,6 +324,7 @@ TDD 的內涵，除了《先寫測試再寫程式》之外，其實可以用以�
 我認為 DHH 真正想表達的是，別被 TDD 給綁住了，對於那些規格不那麼清楚，需要自由想像嘗試的時候，別總是將《先寫測試》作為教條，有時還是可以先寫程式再寫測試的，必須視情況而定。
 
 > 進階閱讀：
+> 
 > 1. [如何说服你的同事使用TDD](https://zhuanlan.zhihu.com/p/31662844)
 > 2. [THE PAIN OF DHH](http://my-codeworks.com/blog/the-pain-of-dhh), May 8, 2014 Rant
 > 3. [TDD isn't dead just because DHH can't do it ](https://news.ycombinator.com/item?id=7645852)
