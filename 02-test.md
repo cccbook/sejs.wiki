@@ -1,36 +1,5 @@
 # 第 2 章 -- TDD 測試
 
-## 練習 1 -- 使用 mocha/TDD/BDD 進行測試
-
-以下練習請從 lodash 套件中選取三個函數實作，
-
-(請同學將選取的三個函數寫在黑板上，不得與老師及其他同學重複)
-
-
-1. 01-mylodash : 實作第一個函數並用你的方式進行測試。
-  * 參考 ： https://lodash.com/docs/
-2. 02-helloMocha : 練習使用 mocha 套件進行測試。
-  * 參考 ： https://mochajs.org/
-3. 03-lodashMocha : 使用 mocha 測試你 01-mylodash 中寫的那個函數。
-  * 參考 : [【單元測試】改變了我程式設計的思維方式](http://www.codedata.com.tw/java/unit-test-the-way-changes-my-programming)
-4. 04-tdd : 採用 TDD 的方式，先寫出第二個函數的測試程式。
-  * TDD : 先寫測試，再寫程式 
-5. 05-tdd2 : 然後再撰寫第二個函數，並完成測試。
-  * 參考 : [搞笑談軟工:關於BDD/TDD的三大誤解](http://teddy-chen-tw.blogspot.com/2014/09/bddtdd.html)
-6. 06-bdd : 採用 chai/BDD 的方式撰寫第三個函數的測試程式。
-  * 參考 : https://www.chaijs.com/guide/styles/#expect
-7. 07-bdd2 : 然後再撰寫第三個函數，並完成測試。
-  * 參考 : [自動軟體測試、TDD 與 BDD](https://medium.com/@yurenju/%E8%87%AA%E5%8B%95%E8%BB%9F%E9%AB%94%E6%B8%AC%E8%A9%A6-tdd-%E8%88%87-bdd-464519672ac5)
-8. 08-cover : 使用 nyc mocha 進行涵蓋度測試。
-  * 參考 : https://github.com/istanbuljs/nyc
-9. 09-tddOrNot : 說明你覺得 TDD/BDD 的優缺點，以及從本次課程學到了甚麼？
-  * 參考 : [如何说服你的同事使用TDD](https://zhuanlan.zhihu.com/p/31662844)
-
-基本參考：[../../example/01-test](../../example/01-test)
-
-完整參考: https://github.com/se107a/ccclodash
-
-
 ## 簡介
 
 從實作的觀點看，程式人在學會《程式設計》之後，第一個要學會的軟體工程技能，就是測試。
@@ -219,8 +188,6 @@ describe('Array', function() {
 
 現在、您應該知道單元測試該怎麼做了，輪到你了！
 
-> 習題 1. 請從 lodash 中挑出一個函數實作 (不可以是 chunk)，然後用 mocha 撰寫測試程式，直到測試通過為止！
-
 > 進階閱讀： [【單元測試】改變了我程式設計的思維方式](http://www.codedata.com.tw/java/unit-test-the-way-changes-my-programming)
 
 
@@ -239,10 +206,6 @@ TDD 的全名是 Test Driven Development, BDD 則是 Behavior Driven Development
 如果你真正開始用 TDD 的方式，先寫測試再寫程式，那麼你就不會用那種《一下就跳入細節》的思考方式，而是先想清楚函數功能，函數的輸入與輸出之規定，長期下來你會發現這種方式蠻有幫助的。
 
 而且當我們先考量測試的時候，通常就會從整個系統的最高層開始想，一層一層的規格寫下來，這樣就有點《由上而下分析定義清楚》的感覺，等到函數規格清楚了，再開始寫程式，所以其實 TDD 會強迫你做系統分析，也不容易寫出一堆根本用不到的程式，而且還會讓你每個函數都確實被測試過，算是一舉數得的做法！
-
-為了讓同學們能真正體會 TDD 的好處，請採用 TDD 的方式完成下列習題。
-
-> 習題 2. 請從 lodash 中挑出第二個函數 (不可以是前面作過的)，然後先用 mocha 撰寫測試程式，接著再去實作該函數，反覆直到測試通過為止！
 
 > 進階閱讀 : [搞笑談軟工:關於BDD/TDD的三大誤解](http://teddy-chen-tw.blogspot.com/2014/09/bddtdd.html)
 
@@ -329,8 +292,6 @@ describe('concat', function () {
 現在您應該能理解 BDD 與 TDD 的差異了，又到了習題時間了，請練習一下 BDD 風格的測試寫法。
 
 
-> 習題 3. 請從 lodash 中挑出第三個函數 (不可以是前面作過的)，然後先用 mocha 撰寫 BDD 測試程式，接著再去實作該函數，反覆直到測試通過為止！
-
 > 進階閱讀 : [自動軟體測試、TDD 與 BDD](https://medium.com/@yurenju/%E8%87%AA%E5%8B%95%E8%BB%9F%E9%AB%94%E6%B8%AC%E8%A9%A6-tdd-%E8%88%87-bdd-464519672ac5)
 
 ## 結語 
@@ -362,4 +323,37 @@ TDD 的內涵，除了《先寫測試再寫程式》之外，其實可以用以�
 2. [THE PAIN OF DHH](http://my-codeworks.com/blog/the-pain-of-dhh), May 8, 2014 Rant
 3. [TDD isn't dead just because DHH can't do it ](https://news.ycombinator.com/item?id=7645852)
 4. [TDD is not Dead](https://medium.com/@allanmacgregor/tdd-is-not-dead-180da4e347fe), Allan MacGregor
+
+## 練習 1 -- 使用 mocha/TDD/BDD 進行測試
+
+以下練習請從 lodash 套件中選取三個函數實作，
+
+(請同學將選取的三個函數寫在黑板上，不得與老師及其他同學重複)
+
+> 基本參考：https://github.com/cccbook/sejs/tree/master/example/02-test
+> 進階參考: https://github.com/se107a/ccclodash
+
+1. 實作第一個函數並用你的方式進行測試。
+  * 參考 ： https://lodash.com/docs/
+2. 練習使用 mocha 套件進行測試。
+  * 參考 ： https://mochajs.org/
+3. 使用 mocha 測試你 01-mylodash 中寫的那個函數。
+  * 參考 : [【單元測試】改變了我程式設計的思維方式](http://www.codedata.com.tw/java/unit-test-the-way-changes-my-programming)
+4. 採用 TDD 的方式，先寫出第二個函數的測試程式。
+  * TDD : 先寫測試，再寫程式 
+5. 然後再撰寫第二個函數，並完成測試。
+  * 參考 : [搞笑談軟工:關於BDD/TDD的三大誤解](http://teddy-chen-tw.blogspot.com/2014/09/bddtdd.html)
+6. 採用 chai/BDD 的方式撰寫第三個函數的測試程式。
+  * 參考 : https://www.chaijs.com/guide/styles/#expect
+7. 然後再撰寫第三個函數，並完成測試。
+  * 參考 : [自動軟體測試、TDD 與 BDD](https://medium.com/@yurenju/%E8%87%AA%E5%8B%95%E8%BB%9F%E9%AB%94%E6%B8%AC%E8%A9%A6-tdd-%E8%88%87-bdd-464519672ac5)
+8. 使用 nyc mocha 進行涵蓋度測試。
+  * 參考 : https://github.com/istanbuljs/nyc
+9. 說明你覺得 TDD/BDD 的優缺點，以及從本次課程學到了甚麼？
+  * 參考 : [如何说服你的同事使用TDD](https://zhuanlan.zhihu.com/p/31662844)
+
+
+做完上述練習，您應該已經學會《單元測試、TDD/BDD》這些技能了，下一章我的重點將會是學習發佈《npm 套件》給別人用的能力！
+
+
 

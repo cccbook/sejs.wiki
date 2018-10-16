@@ -1,6 +1,11 @@
 # 第 3 章 -- Git 合作
 
-## 練習 1 -- Github 基礎
+## 練習
+
+> 基本參考：https://github.com/cccbook/sejs/tree/master/example/03-npm
+> 進階參考: https://github.com/se107a/ccclodash
+
+### 練習 1 -- Github 基礎
 
 1. 延續《上一個練習》在 github 上為你的專案創造一個 repository
 2. 修改你的 package.json 欄位，加入 repository 欄位
@@ -14,7 +19,7 @@
   * npm 套件的發布常常會延時，要過比較久才看得到，您可以在 yarn 看看該套件是否發布完成
   * (yarn 比較快，算是 npm 的競爭對手 ....)
 
-## 練習 2 -- 雙人合作初體驗 (pull request)
+### 練習 2 -- 雙人合作初體驗 (pull request)
 
 請延續 《上一個練習》，試著用一人分飾兩角的方式，採用 organization + pull request 自己與自己合作！
 
@@ -40,7 +45,7 @@
   * a. 使用 git checkout master; git merge ccckmit/develop1; git push origin master 將合併後的版本推回
   * b. 回到主導者 github 專案，去接收 pull request 核可之。(這時貢獻者的版本就合併進來了)
 
-## 練習 3 -- 雙人合作 (Master/Slave 的方式)
+### 練習 3 -- 雙人合作 (Master/Slave 的方式)
 
 請重複上一個練習，但這次不再一人扮演兩角，而是採用兩個人合作的方式。
 
@@ -52,8 +57,6 @@
 6. Master 接收並測試，確認沒問題後接受 pull request.
 
 
-完整執行過程參考: [example/03-git/README.md](../../../example/03-git/README.md)
 
-專案請參考： https://github.com/se107a/ccclodas；
+學完這章您應該已經具備《使用GIT 合作的能力》，下一章的重點將會是《提高程式品質，除錯與避免錯誤的能力》的能力！
 
-完整執行過程參考: ../../../example/03-git/README.md

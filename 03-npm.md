@@ -1,6 +1,10 @@
-# 第 2 章 -- NPM 套件
+# 第 3 章 -- NPM 套件
 
 ## 練習 1 -- 創建並發布 npm 套件
+
+> 基本參考：https://github.com/cccbook/sejs/tree/master/example/03-npm
+> 進階參考: https://github.com/se107a/ccclodash
+
 
 請延續 《上一個練習》，將你的套件出版在 npm 上
 
@@ -32,3 +36,5 @@
 12. 用 npm i 你的套件名稱 安裝並寫一個測試程式，看看你的套件是否正常運作。
 
 完整參考: https://github.com/se107a/ccclodash
+
+學完這章您應該已經具備《撰寫套件發佈給其他人使用的能力了》，下一章的重點將會是培養使用《GIT 合作》的能力！
