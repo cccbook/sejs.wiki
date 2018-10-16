@@ -1,16 +1,18 @@
 ## 軟體工程 -- 以 Node.js 為例
 
-學習《軟體工程》，最好採用《習題導向》的方式，先看完一章的習題，然後在去看書的內文！
+章節 | 主題
+-----|-------------
+第 1 章  | [簡介](01-preface)
+第 2 章  | [TDD 測試](02-test)
+第 3 章  | [NPM 套件](03-npm)
+第 4 章  |  [GIT 合作](04-git)
+第 5 章  | [品質管控](05-quality)
+第 6 章  | [軟體專案](06-project)
+第 7 章  | [系統分析](07-analysis)
+第 8 章  | [系統設計](08-design)
+第 9 章  | [程式實作](09-implement)
+第 10 章  | [上線營運](10-operation)
 
-章節 | 習題        | 內文
------|-------------|----------------------
-0   | [練習 0](https://github.com/cccbook/sejs/tree/master/exercise/00-preface)  | [簡介](preface)
-1   | [練習 1](https://github.com/cccbook/sejs/tree/master/exercise/01-test)  | [TDD 測試](test)
-2   | [練習 2](https://github.com/cccbook/sejs/tree/master/exercise/02-npm)  | [NPM 套件](npm)
-3   | [練習 3](https://github.com/cccbook/sejs/tree/master/exercise/03-git)  | [GIT 合作](git)
-4   | [練習 4](https://github.com/cccbook/sejs/tree/master/exercise/04-quality)  | [品質管控](quality)
-5   | [練習 5](https://github.com/cccbook/sejs/tree/master/exercise/05-project)  | [軟體專案](project)
-6   | [練習 6](https://github.com/cccbook/sejs/tree/master/exercise/06-analysis)  | [系統分析](analysis)
-7   | [練習 7](https://github.com/cccbook/sejs/tree/master/exercise/07-design)  | [系統設計](design)
-8   | [練習 8](https://github.com/cccbook/sejs/tree/master/exercise/08-coding)    | [程式實作](coding)
-9   | [練習 9](https://github.com/cccbook/sejs/tree/master/exercise/09-operation)   | [上線營運](operation)
+學習《軟體工程》，最好採用《習題導向》的方式，先試著做該章習題，然後在去看書的內文！
+
+因此本書每一章的習題都在最前面，而不是最後面。
