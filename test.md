@@ -319,14 +319,14 @@ TDD 的內涵，除了《先寫測試再寫程式》之外，其實可以用以�
 
 * [TDD is dead. Long live testing.](http://david.heinemeierhansson.com/2014/tdd-is-dead-long-live-testing.html), By David Heinemeier Hansson on April 23, 2014
 
-由於 DHH 是著名的 Ruby 套件 Rail 的開發者，因此他的意見就特別被重視，但是天才的想法是很難套到一般人的身上的。
+由於 DHH 是著名的 Ruby 套件 Rail 的開發者，因此他的意見特別被重視，但是天才的想法是很難套到一般人的身上的。
 
-我認為 DHH 真正想表達的是，別被 TDD 給綁住了，對於那些規格不那麼清楚，需要自由想像嘗試的時候，別總是將《先寫測試》作為教條，有時還是可以先寫程式再寫測試的，必須視情況而定。
+我認為 DHH 真正想表達的是，別被 TDD 給綁住了，對於那些規格不那麼清楚，需要自由想像嘗試的時候，別總是拿《先寫測試》作為教條，有時《先寫程式再寫測試》反而會更好，必須視情況而定。
 
-> 進階閱讀：
-> 
-> 1. [如何说服你的同事使用TDD](https://zhuanlan.zhihu.com/p/31662844)
-> 2. [THE PAIN OF DHH](http://my-codeworks.com/blog/the-pain-of-dhh), May 8, 2014 Rant
-> 3. [TDD isn't dead just because DHH can't do it ](https://news.ycombinator.com/item?id=7645852)
-> 4. [TDD is not Dead](https://medium.com/@allanmacgregor/tdd-is-not-dead-180da4e347fe), Allan MacGregor
+## 進階閱讀：
+
+1. [如何说服你的同事使用TDD](https://zhuanlan.zhihu.com/p/31662844)
+2. [THE PAIN OF DHH](http://my-codeworks.com/blog/the-pain-of-dhh), May 8, 2014 Rant
+3. [TDD isn't dead just because DHH can't do it ](https://news.ycombinator.com/item?id=7645852)
+4. [TDD is not Dead](https://medium.com/@allanmacgregor/tdd-is-not-dead-180da4e347fe), Allan MacGregor
 
