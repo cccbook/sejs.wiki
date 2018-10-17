@@ -100,7 +100,7 @@ Eslint 這類工具是可以訂製的，您可以自行決定那些問題要警�
 
 然後用 prettier-standard 'lib/**/*.js' 這樣的指令，一次就可以把全部程式調整好。
 
-```
+```sh
 PS D:\course\sejs\project\ccclodash> npm i prettier-standard -g
 
 PS D:\course\sejs\project\ccclodash> prettier-standard 'lib/**/*.js'
@@ -110,7 +110,7 @@ success formatting 3 files with prettier-standard
 
 問題是，這樣還得下個指令，還是不夠自動化，因此我們可以使用 husky 與 lint-stage 這兩個套件，就能在 git 上傳之前，自動地將程式排好後才上傳。 (懶還要更懶，沒有最懶、只有更懶 ....)
 
-```
+```json
 { 
   "scripts":{
     "precommit": "lint-staged"
@@ -153,7 +153,7 @@ module.exports = chunk
 
 當我們用 mocha 寫測試程式去測時，就會發現這類錯誤。
 
-```
+```sh
 PS D:\course\sejs\project\ccclodash> mocha test/chunkTest.js
 
 
@@ -470,7 +470,7 @@ module.exports = {
 
 當我們撰寫這樣格式的說明後，就可以在安裝好 jsdoc 與樣板 docdash 後，用下列指令產生 API 文件：
 
-```
+```bash
 $ jsdoc index.js lib -r -d docs -t node_modules/docdash
 ```
 
