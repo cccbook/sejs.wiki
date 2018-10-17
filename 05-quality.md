@@ -100,7 +100,7 @@ Eslint 這類工具是可以訂製的，您可以自行決定那些問題要警�
 
 然後用 prettier-standard 'lib/**/*.js' 這樣的指令，一次就可以把全部程式調整好。
 
-```sh
+```bash
 PS D:\course\sejs\project\ccclodash> npm i prettier-standard -g
 
 PS D:\course\sejs\project\ccclodash> prettier-standard 'lib/**/*.js'
@@ -153,7 +153,7 @@ module.exports = chunk
 
 當我們用 mocha 寫測試程式去測時，就會發現這類錯誤。
 
-```sh
+```bash
 PS D:\course\sejs\project\ccclodash> mocha test/chunkTest.js
 
 
