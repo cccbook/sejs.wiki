@@ -9,4 +9,5 @@
 07. [系統分析](07-analysis)
 08. [系統設計](08-design)
 09. [程式實作](09-implement)
-10. [上線營運](10-operation)
+10. [整合測試](10-integration)
+11. [上線營運](11-operation)
