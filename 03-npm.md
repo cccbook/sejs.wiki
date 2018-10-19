@@ -241,7 +241,7 @@ added 24 packages in 15.725s
 }
 ```
 
-多出了 "devDependencies": { "mocha": "^5.2.0"  } 這一段，如果有人透過 git clone 抓下你的專案時，就可以用 npm i 指令將相關套件一次安裝好。(關於 git 的用法，我們會在下一章講解。
+多出了 "devDependencies": { "mocha": "^5.2.0"  } 這一段，如果有人透過 git clone 抓下你的專案時，就可以用 npm i 指令將相關套件一次安裝好。(關於 git 的用法，我們會在下一章講解)
 
 ## 練習 1 -- 創建並發布 npm 套件
 
