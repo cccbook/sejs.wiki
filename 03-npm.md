@@ -203,12 +203,50 @@ npm version 指令後面接 patch 會更新最小版本號，也就是 0.0.1 會
 
 若用 npm version major，則版本號 0.0.1 會快速升到 1.0.0。 (主版本號更新)
 
+## 新增相關套件
 
+假如我們設計的套件，有用到其他 npm 套件，那麼可以用 `npm i 套件名稱 --save` 來安裝，這樣在安裝後就會更新 package.json ，加入  dependencies 欄位，於是當別人安裝你的套件時，這些相關套件也會一併安裝，這樣才不會導致使用者的困擾。
+
+但是有些相關套件並非給一般安裝者使用的，而是給想修改測試你套件的人使用的，這時你就應該加上 --save-dev 參數，如以下範例所示：
+
+```
+PS D:\course\test\xlodash> npm i mocha --save-dev
+npm notice created a lockfile as package-lock.json. You should commit this file.
+npm WARN xlodash@0.0.2 No repository field.
+
++ mocha@5.2.0
+added 24 packages in 15.725s
+```
+
+此時 package.json 會變成這樣
+
+```json
+{
+  "name": "xlodash",
+  "version": "0.0.2",
+  "description": "練習重新實作 lodash 的幾個函數",
+  "main": "index.js",
+  "scripts": {
+    "test": "mocha"
+  },
+  "keywords": [
+    "lodash",
+    "library"
+  ],
+  "author": "ccc",
+  "license": "MIT",
+  "devDependencies": {
+    "mocha": "^5.2.0"
+  }
+}
+```
+
+多出了 "devDependencies": { "mocha": "^5.2.0"  } 這一段，如果有人透過 git clone 抓下你的專案時，就可以用 npm i 指令將相關套件一次安裝好。(關於 git 的用法，我們會在下一章講解。
 
 ## 練習 1 -- 創建並發布 npm 套件
 
 > 基本參考：https://github.com/cccbook/sejs/tree/master/example/03-npm
-> 進階參考: https://github.com/se107a/ccclodash
+> 進階參考: https://github.com/cccbook/sejs/project/ccclodash
 
 
 請延續 《上一個練習》，將你的套件出版在 npm 上
