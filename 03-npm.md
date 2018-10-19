@@ -1,5 +1,210 @@
 # 第 3 章 -- NPM 套件
 
+Npm (Node Package Manager) 是 Node.js 裡面的套件管理工具，可以用來《安裝、創建、更新、發布套件》。
+
+正是因為有了 npm ，所以我們才能輕易地用 npm i lodash 這樣的指令安裝套件。
+
+但是只會安裝套件是不夠的，我們還必須學會發佈套件，這就是本章的第一個重點。
+
+## 創建套件
+
+如果您想發布一個套件，可以使用 npm init 創建套件，以下是我創建 ccclodash 套件的過程。
+
+```
+PS D:\course\test> mkdir xlodash
+
+
+    目錄: D:\course\test
+
+
+Mode                LastWriteTime         Length Name
+----                -------------         ------ ----
+d-----     2018/10/19  上午 07:54                xlodash
+
+
+PS D:\course\test> cd xlodash
+PS D:\course\test\xlodash> npm init
+
+This utility will walk you through creating a package.json file.
+It only covers the most common items, and tries to guess sensible defaults.
+
+See `npm help json` for definitive documentation on these fields
+and exactly what they do.
+
+Use `npm install <pkg>` afterwards to install a package and
+save it as a dependency in the package.json file.
+
+Press ^C at any time to quit.
+package name: (xlodash)
+version: (1.0.0) 0.0.1
+description: 練習重新實作 lodash 的幾個函數
+entry point: (index.js)
+test command: mocha
+git repository:
+keywords: lodash library
+author: ccc
+license: (ISC) MIT
+About to write to D:\course\test\xlodash\package.json:
+
+{
+  "name": "xlodash",
+  "version": "0.0.1",
+  "description": "練習重新實作 lodash 的幾個函數",
+  "main": "index.js",
+  "scripts": {
+    "test": "mocha"
+  },
+  "keywords": [
+    "lodash",
+    "library"
+  ],
+  "author": "ccc",
+  "license": "MIT"
+}
+
+
+Is this ok? (yes) yes
+PS D:\course\test\xlodash> ls
+
+
+    目錄: D:\course\test\xlodash
+
+
+Mode                LastWriteTime         Length Name
+----                -------------         ------ ----
+-a----     2018/10/19  上午 07:55            258 package.json
+```
+
+當您完成這樣的動作，xlodash 資料夾下會出現一個名稱為 package.json 的檔案，內容如下：
+
+```json
+{
+  "name": "xlodash",
+  "version": "0.0.1",
+  "description": "練習重新實作 lodash 的幾個函數",
+  "main": "index.js",
+  "scripts": {
+    "test": "mocha"
+  },
+  "keywords": [
+    "lodash",
+    "library"
+  ],
+  "author": "ccc",
+  "license": "MIT"
+}
+```
+
+接著您只要寫好程式，並以 index.js 為主模組，就可以發佈套件了！
+
+例如我們的 xlodash 實作了 chunk 這個函數如下：
+
+```js
+const _ = (module.exports = {})
+
+// _.chunk(['a', 'b', 'c', 'd'], 2) => [['a', 'b'], ['c', 'd']]
+// _.chunk(['a', 'b', 'c', 'd'], 3) => [['a', 'b', 'c'], ['d']]
+_.chunk = function (list, n) {
+  const clist = []
+  for (let i = 0; i < list.length; i += n) {
+    clist.push(list.slice(i, i + n))
+  }
+  return clist
+}
+```
+
+當然我們必須要測試一下該套件是否正常，所以先寫一個 chunkTest.js 測試程式。
+
+```js
+const assert = require('assert')
+const _ = require('../index')
+
+describe('ccclodash', function () {
+  describe('chunk', function () {
+    it("_.chunk(['a', 'b', 'c', 'd'], 2) equalTo [ [ 'a', 'b' ], [ 'c', 'd' ] ]", function () {
+      assert.deepStrictEqual(_.chunk(['a', 'b', 'c', 'd'], 2), [
+        ['a', 'b'],
+        ['c', 'd']
+      ])
+    })
+    it("_.chunk(['a', 'b', 'c', 'd'], 3) equalTo [ [ 'a', 'b', 'c' ], [ 'd' ] ]", function () {
+      assert.deepStrictEqual(_.chunk(['a', 'b', 'c', 'd'], 3), [
+        ['a', 'b', 'c'],
+        ['d']
+      ])
+    })
+    it("_.chunk(['a', 'b', 'c', 'd'], 3) notEqualTo [ [ 'a', 'b'], ['c' , 'd' ] ]", function () {
+      assert.notDeepStrictEqual(_.chunk(['a', 'b', 'c', 'd'], 3), [
+        ['a', 'b'],
+        ['c', 'd']
+      ])
+    })
+  })
+})
+
+```
+
+然後測試看看：
+
+```
+PS D:\course\test\xlodash> mocha
+
+
+  ccclodash
+    chunk
+      √ _.chunk(['a', 'b', 'c', 'd'], 2) equalTo [ [ 'a', 'b' ], [ 'c', 'd' ] ]
+      √ _.chunk(['a', 'b', 'c', 'd'], 3) equalTo [ [ 'a', 'b', 'c' ], [ 'd' ] ]
+      √ _.chunk(['a', 'b', 'c', 'd'], 3) notEqualTo [ [ 'a', 'b'], ['c' , 'd' ] ]
+
+
+  3 passing (91ms)
+```
+
+沒問題之後，我們應該先寫個 README.md 檔案，讓使用者知道如何用我們的套件。
+
+接著就可以發布該套件了，發布前先到 npm 網站檢查一下 xlodash 這個名稱是否可用 (如果已經被別人佔用了，就得換名字) ，
+
+![](xlodash.png)
+
+如果該名稱是可用的，那麼就可以準備發布了。
+
+發布前你必須先到 npm 官網註冊一個帳戶。
+
+* https://www.npmjs.com/signup
+
+註冊好之後，你必須先在本機用 npm login 登入 (或者用 npm add user ....) ，然後再使用 npm publish ./ 上傳發布。
+
+```
+PS D:\course\test\xlodash> npm publish ./
+
++ xlodash@0.0.1
+```
+
+這樣就發布完成了，我們可以到該專案的網址去看看是否真的有發布上去。
+
+* https://www.npmjs.com/package/xlodash
+
+這樣我們就發佈了一個自己寫的 npm 套件！
+
+## 發佈更新版
+
+如果您對程式進行改版更新，必須要先用 npm version 指令更新版本號之後，才能再次發佈！
+
+```
+PS D:\course\test\xlodash> npm version patch
+v0.0.2
+PS D:\course\test\xlodash> npm publish ./
++ xlodash@0.0.2
+```
+
+npm version 指令後面接 patch 會更新最小版本號，也就是 0.0.1 會變成 0.0.2 。
+
+若用 npm version minor，則版本號 0.0.1 會直接升到 0.1.0。 (次版本號更新)
+
+若用 npm version major，則版本號 0.0.1 會快速升到 1.0.0。 (主版本號更新)
+
+
+
 ## 練習 1 -- 創建並發布 npm 套件
 
 > 基本參考：https://github.com/cccbook/sejs/tree/master/example/03-npm
