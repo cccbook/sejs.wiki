@@ -79,15 +79,15 @@
 
 《系統關係圖》表達了最上層的《程序與資料》之互動關係，以下是一個範例：
 
-![](ContextDiagram.jpg)
+![](https://cccbook.github.io/sejs/docs/img/ContextDiagram.jpg)
 
 《資料流程圖》是 Tom DeMarco 方法的關鍵，表達了《資料+函數》所形成的流動關係：
 
-![](StructuralAnalysis.jpg)
+![](https://cccbook.github.io/sejs/docs/img/StructuralAnalysis.jpg)
 
 《資料字典》則描述了資料表格的欄位定義與用途，是資料專屬的描述方法：
 
-![](DataDictionary.png)
+![](https://cccbook.github.io/sejs/docs/img/DataDictionary.png)
 
 《程式規格》則描述了函數的輸入與輸出，以及函數應該達到的功能等等，是程式專屬的描述方法，這類描述其實就是 TDD/BDD 規格的口語化。其實差不多就是先前 jsdoc 當中所使用到的規格式說明：
 
