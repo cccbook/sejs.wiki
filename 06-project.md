@@ -126,9 +126,17 @@ V 模式應該算是《瀑布模式》的一種《精細化作法》，把由上
 
 但是若採用傳統合約，客戶並不會經常甚至每天與開發團隊一起工作，而且客戶會試圖在一開始就規定鉅細靡遺的合約，這和敏捷開發的《彈性小週期疊代》方法是有衝突的，因此敏捷開發必須採用更敏捷的合約。
 
+敏捷的方法通常每個 sprint 都會產生一個可佈署版本，如下圖所示：
+
+![](https://cccbook.github.io/sejs/docs/img/Evolution.png)
+
+* 圖片來源: Henrik Kniberg -- https://twitter.com/henrikkniberg/status/698071039151054848
+
 > 進階閱讀： 
 > 1. [採用敏捷方法的軟體開發合約該怎麼簽？](https://ihower.tw/blog/archives/2449)
 > 2. [翻譯:敏捷已死](https://ndarkmsnlivespace.wordpress.com/2016/05/10/%E7%BF%BB%E8%AD%AF-%E6%95%8F%E6%8D%B7%E5%B7%B2%E6%AD%BB/)
+
+
 
 ## 團隊合作
 
