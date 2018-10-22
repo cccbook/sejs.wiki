@@ -127,7 +127,7 @@
 
 * http://plantuml.com/
 
-UML 的圖形很多，以下是一些常用的圖形，這些圖形可以用作不同階段的規畫依據。
+UML 的圖形很多，以下是一些常用的圖形，這些圖形是針對不同階段的規畫成果。
 
 1. 使用個案圖 -- 分析階段
 2. 類別圖 -- 設計階段
@@ -141,180 +141,89 @@ UML 的圖形很多，以下是一些常用的圖形，這些圖形可以用作�
 
 ## 使用個案圖
 
+UML 的使用個案圖，和 Scrum 中的 User Story 用途類似，只是表達方法不同，我們在此都做一遍。
+
+BlogMVC: User Story
+
+1. 使用者可以檢視全部貼文列表
+2. 使用者可以新增一筆貼文
+  * 貼文按照新增時間由舊到新列出
+3. 使用者可以檢視單一貼文內容
+  * 包含標題 title 與內容 content
+
+表達成《使用案例圖》差不多像這樣：
+
+```puml
+@startuml
+left to right direction
+使用者 --> (檢視貼文列表)
+note right of (檢視貼文列表)
+ 貼文按照新增時間由舊到新列出
+end note
+
+使用者 --> (新增貼文)
+
+使用者 --> (檢視貼文內容)
+note right of (檢視貼文內容)
+ 包含標題 title 與內容 content
+end note
+
+
+@enduml
+```
+
 《使用個案圖》是系統分析時期的重點，雖然和物件導向技術沒有密切關係，但是卻能表達使用者與系統的互動關係，可以說是最上層的分析圖。
 
 * http://plantuml.com/use-case-diagram
 
 
-```puml
-@startuml
-User << Human >>
-:Main Database: as MySql << Application >>
-(Start) << One Shot >>
-(Use the application) as (Use) << Main >>
-
-User -> (Start)
-User --> (Use)
-
-MySql --> (Use)
-
-@enduml
-```
-
-
-## 類別圖
-
-《類別圖》表達的就是物件導向的 class 與 object 的結構，包含《類別名稱、屬性與函數》：
-
-http://plantuml.com/class-diagram
-
-《類別圖》也表達類別之間的《繼承與使用關係》，以下是一個類別圖的案例。
+接著我們用 WebPos 系統作範例：
 
 ```puml
 @startuml
-Object <|-- ArrayList
-
-Object : equals()
-ArrayList : Object[] elementData
-ArrayList : size()
-
-class Dummy {
-  String data
-  void methods()
-}
-
-class Flight {
-   flightNumber : Integer
-   departureTime : Date
-}
+left to right direction
+客戶 <<使用者>>
+客戶 --> (註冊)
+客戶 --> (登入)
+note right of 登入 : 第一版不支援\nFacebook\nGoogle\n登入
+客戶 --> (登出)
+客戶 --> (搜尋商店)
+(搜尋商店) .> (顯示商店列表) : include
+客戶 --> (下訂單)
+客戶 --> (客戶報表)
 @enduml
 ```
 
-## 循序圖
+《使用個案圖》完成之後，就可以進一步深入更詳細的《使用個案描述》，請參考下列文章：
 
-《循序圖》表達的是《物件之間訊息傳遞的故事》，可以將《使用個案》進一步精細化與明確化，而且對找出物件間的動作 (也就是成員函數) ，以及確認動作的順序關係有所幫助。
+* Use Case Description（描述使用案例）
+  * http://relyky.blogspot.com/2010/03/use-case-description.html
+* [用例: Use Case](https://zh.wikipedia.org/wiki/%E7%94%A8%E4%BE%8B)
 
-http://plantuml.com/sequence-diagram
+## 敏捷的系統分析
 
-```puml
-@startuml
-participant User
+敏捷開發方法可以搭配 UML 使用，開發者可以用《手繪》的方式溝通，也可以用 UML 繪圖工具 (以方便敏捷為主要考量)。
 
-User -> A: DoWork
-activate A
+敏捷開發當中會使用《使用者故事》(User Story) 來描述，這與 UML 《使用個案》進一步精細化後的《使用案例文件》很像，
 
-A -> B: << createRequest >>
-activate B
-
-B -> C: DoWork
-activate C
-C --> B: WorkDone
-destroy C
-
-B --> A: RequestCreated
-deactivate B
-
-A -> User: Done
-deactivate A
-
-@enduml
-```
-
-## 活動圖 (Activity Diagram)
-
-UML 裡的《活動圖》其實就是《流程圖》，《活動圖》表達的就是《演算法》，而 PlantUML 裡的文字寫法其實就可以直接拿來當演算法表示，更棒的是 PlantUML 會直接幫你畫出《像流程圖一樣的活動圖》。
-
-* http://plantuml.com/activity-diagram-beta
-
-迴圈
-
-```puml
-@startuml
-
-start
-
-while (data available?)
-  :read data;
-  :generate diagrams;
-endwhile
-
-stop
-
-@enduml
-```
-
-並行處理
-
-```puml
-@startuml
-
-start
-
-if (multiprocessor?) then (yes)
-  fork
-	:Treatment 1;
-  fork again
-	:Treatment 2;
-  end fork
-else (monoproc)
-  :Treatment 1;
-  :Treatment 2;
-endif
-
-@enduml
-```
-
-## 狀態圖 (State Diagram)
-
-如果要特別關注狀態轉換，可以繪製狀態圖
-
-* http://plantuml.com/state-diagram
-
-
-```puml
-@startuml
-hide empty description
-[*] --> State1
-State1 --> [*]
-State1 : this is a string
-State1 : this is another string
-
-State1 -> State2
-State2 --> [*]
-@enduml
-
-合成状态
-一个状态也可能是合成的，必须使用关键字state和花括号来定义合成状态。
-
-@startuml
-scale 350 width
-[*] --> NotShooting
-
-state NotShooting {
-  [*] --> Idle
-  Idle --> Configuring : EvConfig
-  Configuring --> Idle : EvConfig
-}
-
-state Configuring {
-  [*] --> NewValueSelection
-  NewValueSelection --> NewValuePreview : EvNewValue
-  NewValuePreview --> NewValueSelection : EvNewValueRejected
-  NewValuePreview --> NewValueSelection : EvNewValueSaved
-  
-  state NewValuePreview {
-	 State1 -> State2
-  }
-  
-}
-@enduml
-```
-
-## 敏捷的系統分析設計
-
+* https://en.wikipedia.org/wiki/User_story
+* [10 TIPS FOR WRITING GOOD USER STORIES](https://www.romanpichler.com/blog/10-tips-writing-good-user-stories/)
 * [User Stories (1) 什麼是 User Story?](https://ihower.tw/blog/archives/2090)
 * [人人都該學習的技術：從 Idea 到成品，撰寫 User Story 的能力](http://blog.xdite.net/posts/2014/05/29/from-idea-to-product-user-story)
 
+## 再論軟體開發模式
+
+理想的軟體工程實施方式，應該是按著《分析 => 設計 => 實作 => 佈署》的步驟進行，雖然也可以採用迭代循環，分成很多個螺旋，但每個螺旋裡都會有《分析 => 設計 => 實作 => 佈署》等步驟。
+
+不過、真正要實施的時候，常常都很難按照《分析 => 設計 => 實作 => 佈署》的步驟依次進行。
+
+真正的系統開發的順序經常會是《交互穿插》的，我們可能先進行簡單的分析，然後開立設計規格，之後實作幾個函數，接著撰寫測試程式，測試過了之後又繼續分析 ...
+
+也可能先寫個程式範例、從該範例得到一些技術經驗之後，之後擴大一點，然後撰寫測試程式，等到最後再來繪製設計圖，然後才知道整個系統應該長甚麼樣。
+
+而這樣的過程，就很難區分《分析 => 設計 => 實作 => 佈署》等階段，因為各個階段經常是混合再一起，一天之內可能既要《修改程式》、又要作《分析、設計》，甚至還要《佈署很多次》。
+
+因此在敏捷開發方法當中，就乾脆不區分這些階段，甚至也不區分職務，每個人都要負責《寫程式、測試、分析、設計、佈署》等等工作。
 
 ## 練習
 

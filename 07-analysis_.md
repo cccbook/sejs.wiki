@@ -1,0 +1,271 @@
+# 第 7 章 -- 系統分析
+  
+  
+在開發一個軟體的過程當中，不管採用何種模式，通常還是會有《分析、設計、實作、上線》等階段。
+  
+這些階段在理想的《瀑布模式》上是不會回頭的，一路實施下去。
+  
+但是在《螺旋或敏捷》之類的模式下，則通常採用《小循環的方式》，每個小循環各自有自己的《分析、設計、實作、上線》階段。
+  
+《系統分析》是專案一開始就要進行的事項，通常可以進一步細分為下列子項目：
+  
+1. 可行性分析：確認專案目標以及可行性。
+2. 需求分析：探詢並列出專案需求。
+3. 系統分析：將需求規格化，讓設計人員可以掌握需求，不會誤解。這樣才能進一步進行《系統設計》。
+  
+> 進階閱讀： [維基百科:需求分析](https://zh.wikipedia.org/wiki/%E9%9C%80%E6%B1%82%E5%88%86%E6%9E%90 )
+  
+## 需求分析
+  
+  
+在早期、需求分析的重要性經常被低估，但是後來發現當《需求分析》有誤，其代價會比《後面的階段出錯》嚴重很多。
+  
+假如程式設計階段的錯誤代價為 1 ，那麼個階段出錯的代價很可能類似下列狀況：
+  
+1. 程式設計錯誤： 1
+2. 系統設計錯誤： 10
+3. 需求分析錯誤： 100
+  
+所以、很多經驗豐富的專案領導人會知道，探索需求是整個專案最重要，但是經常也是最難的一件事情。
+  
+《需求分析》要做的事情列舉如下：
+  
+1. 確認所有持有關鍵資訊的人
+2. 從關鍵人物獲得可用的資訊
+3. 把這些資訊轉化為清晰的和完整的形式
+4. 考慮專案與解法是否可行
+5. 考慮是否能在規定的時間裡完成
+6. 考慮價格上是否負擔得起
+7. 考慮是否合法或符合道德
+  
+但是這些事情的困難度往往被低估，分析的時候經常會遭遇以下困難或疑點：
+  
+1. 顧客方面的問題：
+  * 顧客一開始所提出的需求，往往不完全、太樂觀或過分受到老系統的影響；
+  * 顧客不明白他自己需要什麼
+  * 顧客不願將他們的需要固定在一系列寫在紙上的條例中
+  * 在價格和時間確定後，顧客堅持要求新的需要
+  * 分析者與顧客的通訊太緩慢
+  * 顧客不參加回顧或無法參加回顧
+  * 顧客缺乏技術上的知識
+  * 顧客缺乏對軟體開發的知識
+2. 軟體開發者方面的問題：
+  * 軟體工程師與他們的顧客往往使用不同的詞彙，結果開發出來的軟體不符合顧客需求。
+  * 軟體開發者希望《系統功能簡單一致，或者可以重用現有的程式碼》，但顧客卻希望《能符合現有流程或習慣》。
+  * 軟體開發整不希望開發時經常修改規格，或者被客戶打擾而無法專注開發。
+  
+由於這兩方難以直接溝通，因此《系統分析師》就成了一個重要的角色！
+  
+在職場上，有時這個角色會分屬在不同職稱的人身上，像是《產品經理》、《專案主管》兩者，都可能在某整程度上扮演了《系統分析師的角色！
+  
+目前《系統分析設計》方法，通常是搭配《物件導向技術》的，物件導向分析方法中最廣為人知的是 UML 統一塑模語言 (Unified Modeling Language)。
+  
+但是在《物件導向分析技術》興起之前，《結構化分析技術》曾經是主流，讓我們先介紹一下《結構化分析技術》。
+  
+## 結構化分析與設計
+  
+  
+結構化分析是因應《結構化程式設計》而誕生的《系統分析設計》方式，由於當時的程式語言沒有《物件》概念，程式的主角只有《函數》，而函數處理輸出入時則會用到《資料》。
+  
+還記得 Niklaus Wirth 這位圖靈獎級的程式語言大師曾經說過：
+  
+>  Algorithms + Data Structures = Programs
+  
+這句話反映了《結構化程式設計》時代的背景技術，演算法 Algorithms 代表的就是函數，而資料結構 Data Structures 代表的就是資料，這兩者的組合就形成了程式。
+  
+結構化分析時代的大師 Tom DeMarco 的分析方法就根據這樣的背景技術，設計了一系列的圖形與表格：
+  
+1. 系統關係圖
+2. 資料流程圖
+3. 資料字典
+4. 程式規格
+  
+《系統關係圖》表達了最上層的《程序與資料》之互動關係，以下是一個範例：
+  
+![](https://cccbook.github.io/sejs/docs/img/ContextDiagram.jpg )
+  
+《資料流程圖》是 Tom DeMarco 方法的關鍵，表達了《資料+函數》所形成的流動關係：
+  
+![](https://cccbook.github.io/sejs/docs/img/StructuralAnalysis.jpg )
+  
+《資料字典》則描述了資料表格的欄位定義與用途，是資料專屬的描述方法：
+  
+![](https://cccbook.github.io/sejs/docs/img/DataDictionary.png )
+  
+(上圖來源: https://dataedo.com/kb/data-glossary/what-is-data-dictionary)
+  
+《程式規格》則描述了函數的輸入與輸出，以及函數應該達到的功能等等，是程式專屬的描述方法，這類描述其實就是 TDD/BDD 規格的口語化。其實差不多就是先前 jsdoc 當中所使用到的規格式說明：
+  
+```js
+/**
+ * Creates an array of elements split into groups the length of `size`.
+ * If `array` can't be split evenly, the final chunk will be the remaining
+ * elements.
+ *
+ * @memberof _
+ * @since 0.1.0
+ * @category Array
+ * @param {Array} array The array to process.
+ * @param {number} [size=1] The length of each chunk
+ * @returns {Array} Returns the new array of chunks.
+ * @example
+ *
+ * _.chunk(['a', 'b', 'c', 'd'], 2)
+ * // => [['a', 'b'], ['c', 'd']]
+ *
+ * _.chunk(['a', 'b', 'c', 'd'], 3)
+ * // => [['a', 'b', 'c'], ['d']]
+ */
+```
+  
+透過這些方式，逐漸描述出整個系統的結構，這就是所謂的《結構化分析設計方法》！
+  
+當然、這樣的方法是建構在《需求已經確定》的前提上，才能進行的規劃。
+  
+為了確定需求，我們必須要先有明確的主題，在這本書的後半部當中，我們將以 WebPos 這個《網路銷售時點系統》 (Point of Sale, POS) 作為案例，就像先前我們採用《模仿 lodash》來說明前幾章的主題一樣，示範系統分析的過程是如何進行的，讓我們先描述一下 WebPos 的需求。
+  
+## UML 統一塑模語言
+  
+  
+我們將採用 UML 這樣的《物件導向分析繪圖法》，搭配 [PlantUML](http://plantuml.com/ ) 這套工具進行 WebPos 的系統分析與設計，以下是 PlantUML 工具的網址，您可以看看其中的圖形，會對 UML 有一些基礎的概念。
+  
+* http://plantuml.com/
+  
+UML 的圖形很多，以下是一些常用的圖形，這些圖形是針對不同階段的規畫成果。
+  
+1. 使用個案圖 -- 分析階段
+2. 類別圖 -- 設計階段
+3. 循序圖 -- 設計階段
+4. 活動圖 -- 設計階段
+5. 狀態圖 -- 設計階段
+6. 組件圖 -- 佈署階段
+7. 佈署圖 -- 佈署階段
+  
+以下我們先分別看看這些圖形的範例，以便有個基本概念。
+  
+## 使用個案圖
+  
+  
+《使用個案圖》是系統分析時期的重點，雖然和物件導向技術沒有密切關係，但是卻能表達使用者與系統的互動關係，可以說是最上層的分析圖。
+  
+* http://plantuml.com/use-case-diagram
+  
+  
+
+![](../../../assets/af1634ac957f67e8f2340e14d705bdd90.png?0.5413030391754075)  
+  
+  
+## 類別圖
+  
+  
+《類別圖》表達的就是物件導向的 class 與 object 的結構，包含《類別名稱、屬性與函數》：
+  
+http://plantuml.com/class-diagram
+  
+《類別圖》也表達類別之間的《繼承與使用關係》，以下是一個類別圖的案例。
+  
+
+![](../../../assets/af1634ac957f67e8f2340e14d705bdd91.png?0.3866089471677743)  
+  
+## 循序圖
+  
+  
+《循序圖》表達的是《物件之間訊息傳遞的故事》，可以將《使用個案》進一步精細化與明確化，而且對找出物件間的動作 (也就是成員函數) ，以及確認動作的順序關係有所幫助。
+  
+http://plantuml.com/sequence-diagram
+  
+
+![](../../../assets/af1634ac957f67e8f2340e14d705bdd92.png?0.9296199919821928)  
+  
+## 活動圖 (Activity Diagram)
+  
+  
+UML 裡的《活動圖》其實就是《流程圖》，《活動圖》表達的就是《演算法》，而 PlantUML 裡的文字寫法其實就可以直接拿來當演算法表示，更棒的是 PlantUML 會直接幫你畫出《像流程圖一樣的活動圖》。
+  
+* http://plantuml.com/activity-diagram-beta
+  
+迴圈
+  
+
+![](../../../assets/af1634ac957f67e8f2340e14d705bdd93.png?0.06529920507009468)  
+  
+並行處理
+  
+
+![](../../../assets/af1634ac957f67e8f2340e14d705bdd94.png?0.24555952932379244)  
+  
+## 狀態圖 (State Diagram)
+  
+  
+如果要特別關注狀態轉換，可以繪製狀態圖
+  
+* http://plantuml.com/state-diagram
+  
+  
+
+![](../../../assets/af1634ac957f67e8f2340e14d705bdd95.png?0.11604461227303942)  
+  
+以下是有合成狀態的狀態圖。
+  
+
+![](../../../assets/af1634ac957f67e8f2340e14d705bdd96.png?0.7823775704698877)  
+  
+## 實體關係圖
+  
+  
+* [Do ERD's count as UML diagrams?](https://stackoverflow.com/questions/48191228/do-erds-count-as-uml-diagrams )
+  
+關係的圖示符號：https://github.com/plantuml/plantuml/pull/31
+  
+
+![](../../../assets/af1634ac957f67e8f2340e14d705bdd97.png?0.7704033447820215)  
+  
+更完整的範例 : https://gist.github.com/QuantumGhost/0955a45383a0b6c0bc24f9654b3cb561
+  
+
+![](../../../assets/af1634ac957f67e8f2340e14d705bdd98.png?0.6855220897581213)  
+  
+## 敏捷的系統分析設計
+  
+  
+敏捷開發方法可以搭配 UML 使用，開發者可以用《手繪》的方式溝通，也可以用 UML 繪圖工具 (以方便敏捷為主要考量)。
+  
+敏捷開發當中會使用《使用者故事》(User Story) 來描述，這與 UML 《使用個案》進一步精細化後的《使用案例文件》很像，
+  
+* [User Stories (1) 什麼是 User Story?](https://ihower.tw/blog/archives/2090 )
+* [人人都該學習的技術：從 Idea 到成品，撰寫 User Story 的能力](http://blog.xdite.net/posts/2014/05/29/from-idea-to-product-user-story )
+  
+  
+## 練習
+  
+  
+  
+### 練習 1 -- 使用 PlantUML
+  
+  
+1. 安裝 PlantUML
+  * http://plantuml.com/
+2. 安裝 VsCode 的 Markdown Preview Enhanced 插件
+  * Markdown Preview Enhanced 對 Markdown 按 Ctrl-K-V 可以預覽
+  * Markdown Preview Enhanced 支援很多功能，請參考：https://shd101wyy.github.io/markdown-preview-enhanced/#/zh-tw/
+  * 單獨的 PlantUML 的副檔名必須要是 puml 才能正確顯示。(預覽用 Alt-D)
+  
+特別推薦：雖然一直在用，但仔細一看才發現Markdown Preview Enhanced 這個 vscode 插件功能是如此強大，根本神器阿！
+* 支援 markdown, plantUML, laTex
+* 還支援 Code Chunk, ER-Diagram, Matplotlib, tikz(畫電路圖) ...
+  * https://shd101wyy.github.io/markdown-preview-enhanced/#/zh-tw/code-chunk
+* 支援幻燈片
+  * https://shd101wyy.github.io/markdown-preview-enhanced/#/zh-tw/presentation
+* 支援寫電子書，用 pandoc 輸出
+  * https://shd101wyy.github.io/markdown-preview-enhanced/#/zh-tw/ebook
+  
+  
+### 練習 2 -- iChat 系統分析
+  
+  
+0. 請設計一個聊天系統 iChat
+1. 請寫出 iChat 的使用個案，並畫出使用個案圖。
+2. 請根據 usecase 繪出 iChat 的循序圖 ...
+3. 請寫出或繪出 iChat 的類別圖 (有幾個類別，分別有哪些函數)
+4. 請設計出 iChat 的使用者介面，搭配 usecase 與 sequence diagram. 
+  
