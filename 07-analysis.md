@@ -119,8 +119,6 @@
 
 當然、這樣的方法是建構在《需求已經確定》的前提上，才能進行的規劃。
 
-為了確定需求，我們必須要先有明確的主題，在這本書的後半部當中，我們將以 WebPos 這個《網路銷售時點系統》 (Point of Sale, POS) 作為案例，就像先前我們採用《模仿 lodash》來說明前幾章的主題一樣，示範系統分析的過程是如何進行的，讓我們先描述一下 WebPos 的需求。
-
 ## UML 統一塑模語言
 
 我們將採用 UML 這樣的《物件導向分析繪圖法》，搭配 [PlantUML](http://plantuml.com/) 這套工具進行 WebPos 的系統分析與設計，以下是 PlantUML 工具的網址，您可以看看其中的圖形，會對 UML 有一些基礎的概念。
@@ -139,9 +137,11 @@ UML 的圖形很多，以下是一些常用的圖形，這些圖形是針對不�
 
 以下我們先分別看看這些圖形的範例，以便有個基本概念。
 
-## 使用個案圖
+## 使用者故事 User Story
 
-UML 的使用個案圖，和 Scrum 中的 User Story 用途類似，只是表達方法不同，我們在此都做一遍。
+敏捷開發中建議使用 User Story 描述需求，
+
+以下是經典網誌系統 BlogMVC 的 User Story : 
 
 BlogMVC: User Story
 
@@ -151,7 +151,18 @@ BlogMVC: User Story
 3. 使用者可以檢視單一貼文內容
   * 包含標題 title 與內容 content
 
-表達成《使用案例圖》差不多像這樣：
+> 進階閱讀：  
+> 1. https://en.wikipedia.org/wiki/User_story
+> [10 TIPS FOR WRITING GOOD USER STORIES](https://www.romanpichler.com/blog/10-tips-writing-good-user-stories/)
+> 2. [User Stories (1) 什麼是 User Story?](https://ihower.tw/blog/archives/2090)
+> 3. [人人都該學習的技術：從 Idea 到成品，撰寫 User Story 的能力](http://blog.xdite.net/posts/2014/05/29/from-idea-to-product-user-story)
+
+
+雖然敏捷開發中建議使用 User Story 的方式，但是也可以搭配 UML 使用，開發者可以用《手繪》的方式溝通，也可以用 UML 繪圖工具 (以方便敏捷為主要考量)。
+
+## 使用個案圖
+
+UML 的使用個案圖，和 User Story 類似卻又有些不同，上述的 User Story 若表達成《使用案例圖》會是這樣：
 
 ```puml
 @startuml
@@ -176,8 +187,7 @@ end note
 
 * http://plantuml.com/use-case-diagram
 
-
-接著我們用 WebPos 系統作範例：
+接著讓我們用另一個案例 WebPos 系統作示範：
 
 ```puml
 @startuml
@@ -194,22 +204,55 @@ note right of 登入 : 第一版不支援\nFacebook\nGoogle\n登入
 @enduml
 ```
 
-《使用個案圖》完成之後，就可以進一步深入更詳細的《使用個案描述》，請參考下列文章：
+《使用個案圖》完成之後，就可以進一步深入更詳細的《使用個案描述》，
 
-* Use Case Description（描述使用案例）
-  * http://relyky.blogspot.com/2010/03/use-case-description.html
-* [用例: Use Case](https://zh.wikipedia.org/wiki/%E7%94%A8%E4%BE%8B)
+```
+使用個案名稱：下訂單
 
-## 敏捷的系統分析
+行為者：客戶
 
-敏捷開發方法可以搭配 UML 使用，開發者可以用《手繪》的方式溝通，也可以用 UML 繪圖工具 (以方便敏捷為主要考量)。
+前提：剛進入時顯示空訂單
 
-敏捷開發當中會使用《使用者故事》(User Story) 來描述，這與 UML 《使用個案》進一步精細化後的《使用案例文件》很像，
+結束狀態：選好購物項目，並送交伺服器儲存
 
-* https://en.wikipedia.org/wiki/User_story
-* [10 TIPS FOR WRITING GOOD USER STORIES](https://www.romanpichler.com/blog/10-tips-writing-good-user-stories/)
-* [User Stories (1) 什麼是 User Story?](https://ihower.tw/blog/archives/2090)
-* [人人都該學習的技術：從 Idea 到成品，撰寫 User Story 的能力](http://blog.xdite.net/posts/2014/05/29/from-idea-to-product-user-story)
+一系列之事件：
+
+正常程序－
+1. 客戶進入某商店之訂單畫面
+2. 客戶選取商品並設定數量後放入訂單
+3. 訂單畫面會不斷計算金額顯示給客戶看
+  3.1 計算單項產品金額＝ 單價×數量 
+  3.2 計算訂購總金額：Σ（單項產品金額）
+4. 客戶可以連續訂購多項商品，訂購數量最多十項。
+5. 客戶完成訂單，按下《送出按鈕》下訂
+
+例外狀況 1 －
+1. 客戶不慎選錯項目，可以按下放棄處理。
+2. 此種情況將不會儲存該訂單紀錄。
+
+例外狀況 2 －
+1. 客戶不慎下錯訂單。
+2. 此種情況在還沒生產之前，可以取消訂單。
+3. 若已經付款，則必須進行退費處理。
+
+例外狀況 3 －
+1. 客戶發現訂單內容有誤
+2. 此種情況在還沒付費之前，可以修改訂單。
+3. 若已經付費但未生產，則可以取消訂單，進行退費處理。
+
+```
+
+當然、如果採用《敏捷式開發》，我們也可以用 User Story 進行上述描述，只是 User Story 建議採用下列方式敘述。
+
+> As a (role) I can (capability), so that (receive benefit)
+> 作為 (特定角色) ，我可以 (怎麼做)，才能 (達成任務)
+
+這種敏捷式的 User Story 比較彈性，用起來也會輕鬆很多，或許也算是一種易用的 [文件驅動開發](https://gist.github.com/zsup/9434452?fbclid=IwAR2FVYJMmGpmeZapF2W9DzasSFmd9ro_I6qM4KDNu3GjpeZsosYvgCjnbew) (Document Driven Development, DDD) 方法。
+
+> 進階閱讀
+> 
+> 1. [Use Case Description（描述使用案例）](http://relyky.blogspot.com/2010/03/use-case-description.html)
+> 2. [用例: Use Case](https://zh.wikipedia.org/wiki/%E7%94%A8%E4%BE%8B)
 
 ## 再論軟體開發模式
 

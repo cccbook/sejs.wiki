@@ -174,10 +174,29 @@ Product Backlog 按照優先級排列工作需求。在疊代計劃會議中，�
 
 ![](https://cccbook.github.io/sejs/docs/img/sprintMeeting.jpg)
 
-對於整個系統而言，Scrum 建議用 Burndown Chart (燃盡圖) 來管控進度，以下是體現了21天的進度的燃盡圖。
+## 時程規劃與掌控
+
+Scrum 建議用 Burndown Chart (燃盡圖) 來管控專案進度，規劃並掌握軟體開發時程，以下是體現了21天的進度的燃盡圖。
 
 ![](https://cccbook.github.io/sejs/docs/img/BurndownChart.png)
 
+但是在掌控時程的過程當中，應該採用甚麼方式，注意甚麼事項呢？
+
+約耳趣談軟體一書的作者 Joel Spolsky 在 [無痛軟體時程](http://local.joelonsoftware.com/wiki/The_Joel_on_Software_Translation_Project:%E7%84%A1%E7%97%9B%E8%BB%9F%E9%AB%94%E6%99%82%E7%A8%8B) 這篇文章中給出了一些他的做法，以下摘錄其中要點以供參考：
+
+1. 使用微軟Excel
+2. 簡單就好
+3. 每個功能應該包含多項工作
+4. 只有實際要寫該程式的程式員才能排出該項的時程
+5. 把工作分得很細
+6. 記錄最初和目前的估計
+7. 每天更新耗時(elapsed)欄位 (或畫在燃盡圖上)
+8. 加上國定假日，休假等等項目
+9. 把除錯時間排入時程！
+10. 把整合 (Integration) 時間排入時程中
+11. 在時程中加上緩衝時間
+12. 絕對不要讓經理叫程式員縮減估計時間
+13. 時程就像積木，時程來不及只能縮減開發項目，或者延長時程，但不能硬塞或壓縮。
 
 ## 落實到程式
 
