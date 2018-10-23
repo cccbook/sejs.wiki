@@ -6,15 +6,15 @@
 
 讓我們先展示一下該系統地執行結果，首先是執行畫面：
 
-![](https://github.com/cccbook/sejs/blob/master/docs/img/blogList0.png)
+![](https://cccbook.github.io/sejs/docs/img/blogList0.png)
 
 當我們按下《創建新貼文》連結後，會進入以下畫面：
 
-![](https://github.com/cccbook/sejs/blob/master/docs/img/blogCreate.png)
+![](https://cccbook.github.io/sejs/docs/img/blogCreate.png)
 
 接著填寫標題內容後送出，會回到執行畫面，然後顯示有一筆貼文：
 
-![](https://github.com/cccbook/sejs/blob/master/docs/img/blogList1.png)
+![](https://cccbook.github.io/sejs/docs/img/blogList1.png)
 
 當我們點進該貼文之後，會顯示貼文內容：
 

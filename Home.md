@@ -1,6 +1,5 @@
 ## 軟體工程 -- 以 Node.js 為例
 
-
 01. [簡介](01-preface)
 02. [TDD 測試](02-test)
 03. [NPM 套件](03-npm)
@@ -19,7 +18,6 @@
 3. [Refactor 代碼重構](A3-refactor)
 
 ## 案例
-1. [網誌系統](C1-blog)
-  1. [經典網誌](C1.1-blogMvc_)
-  2. [AJAX網誌](C1.2-blogAjax)
-2. [WebPos系統](C2-WebPos)
+1. [經典網誌系統](C1-blogMvc_)
+2. [AJAX網誌](C2-blogAjax_)
+3. [WebPos系統](C3-WebPos_)

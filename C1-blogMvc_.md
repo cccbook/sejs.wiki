@@ -7,15 +7,15 @@
   
 讓我們先展示一下該系統地執行結果，首先是執行畫面：
   
-![](https://github.com/cccbook/sejs/blob/master/docs/img/blogList0.png )
+![](https://cccbook.github.io/sejs/docs/img/blogList0.png )
   
 當我們按下《創建新貼文》連結後，會進入以下畫面：
   
-![](https://github.com/cccbook/sejs/blob/master/docs/img/blogCreate.png )
+![](https://cccbook.github.io/sejs/docs/img/blogCreate.png )
   
 接著填寫標題內容後送出，會回到執行畫面，然後顯示有一筆貼文：
   
-![](https://github.com/cccbook/sejs/blob/master/docs/img/blogList1.png )
+![](https://cccbook.github.io/sejs/docs/img/blogList1.png )
   
 當我們點進該貼文之後，會顯示貼文內容：
   
@@ -43,7 +43,7 @@ UML 的使用個案圖，和 Scrum 中的 User Story 用途類似，只是表達
   
   
 
-![](https://cccbook.github.io/sejs/docs/assets/1679e73aa4850b7bb931a87c2b4b866b0.png?0.26869169385155467)  
+![](../assets/6470f1c37e1a52f947d41a40f4b43c900.png?0.1148582501472104)  
   
 ## 設計
   
@@ -67,7 +67,7 @@ BlogMVC 採用經典網站設計方式，也就是全部的資訊都在 Server �
   
   
 
-![](https://cccbook.github.io/sejs/docs/assets/1679e73aa4850b7bb931a87c2b4b866b1.png?0.4428796964455326)  
+![](../assets/6470f1c37e1a52f947d41a40f4b43c901.png?0.1712525031583476)  
   
 ## 循序圖
   
@@ -75,7 +75,7 @@ BlogMVC 採用經典網站設計方式，也就是全部的資訊都在 Server �
 類別與函數都確定後，就可以用《循序圖》描述詳細的互動關係。
   
 
-![](https://cccbook.github.io/sejs/docs/assets/1679e73aa4850b7bb931a87c2b4b866b2.png?0.003456448100849663)  
+![](../assets/6470f1c37e1a52f947d41a40f4b43c902.png?0.26046057843603143)  
   
 ## BDD 測試
   
@@ -92,7 +92,7 @@ BlogMVC 採用經典網站設計方式，也就是全部的資訊都在 Server �
 若使用 UML 當中的《循序圖》(Sequence Diagram) 描述該案例，則可繪製出下列的《測試案例循序圖》：
   
 
-![](https://cccbook.github.io/sejs/docs/assets/1679e73aa4850b7bb931a87c2b4b866b3.png?0.3553667836667087)  
+![](../assets/6470f1c37e1a52f947d41a40f4b43c903.png?0.5321331788518635)  
   
 透過這樣的分析，要寫出測試程式 test.js 就容易了。
   
