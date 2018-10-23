@@ -10,7 +10,7 @@
 08. [系統設計](08-design_)
 09. [程式實作](09-implement)
 10. [系統測試](10-verify)
-11. [上線營運](11-operation)
+11. [上線營運](11-operation_)
 
 ## 附錄
 1. [UML 圖形建模](A1-uml)
