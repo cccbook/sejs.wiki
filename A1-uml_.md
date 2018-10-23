@@ -13,7 +13,7 @@
   
   
 
-![](../assets/3ce720efe229fae7a1e740376fa2741c0.png?0.09905154586992415)  
+![](https://github.com/cccbook/sejs/blob/master/docs/assets/3ce720efe229fae7a1e740376fa2741c0.png?0.09905154586992415)  
   
 ## 活動圖
   
@@ -21,12 +21,12 @@
 有泳道 (Swimlane) 的活動圖：
   
 
-![](../assets/3ce720efe229fae7a1e740376fa2741c1.png?0.9756635853149449)  
+![](https://github.com/cccbook/sejs/blob/master/docs/assets/3ce720efe229fae7a1e740376fa2741c1.png?0.9756635853149449)  
   
 更詳細的案例：
   
 
-![](../assets/3ce720efe229fae7a1e740376fa2741c2.png?0.3771914446633695)  
+![](https://github.com/cccbook/sejs/blob/master/docs/assets/3ce720efe229fae7a1e740376fa2741c2.png?0.3771914446633695)  
   
 ## Markdown Preview Enhanced
   
