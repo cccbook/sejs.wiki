@@ -9,7 +9,7 @@
 07. [系統分析](07-analysis_)
 08. [系統設計](08-design_)
 09. [程式實作](09-implement)
-10. [系統測試](10-verify)
+10. [系統測試](10-verify_)
 11. [上線營運](11-operation_)
 
 ## 附錄
@@ -19,6 +19,6 @@
 
 ## 案例
 1. [網誌系統](C1-blog)
-    * [經典網誌](C1.1-blogMvc_)
-    * [AJAX網誌](C1.2-blogAjax)
+  1. [經典網誌](C1.1-blogMvc_)
+  2. [AJAX網誌](C1.2-blogAjax)
 2. [WebPos系統](C2-WebPos)
