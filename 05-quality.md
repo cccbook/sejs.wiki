@@ -405,17 +405,50 @@ i!=1
 
 ## 模組化
 
-良好的模組化是提高程式品質的好方法，在設計模組的時候，記得遵守一些原則。像是：
+良好的模組化是提高程式品質的好方法，在設計函數模組時，記得遵循一些原則。像是：
 
-1. KISS 原則: 能簡單就不要複雜的 Keep It Simple and Stupid。
+1. KISS 原則: 能簡單就不要複雜的
+  * KISS: Keep It Simple and Stupid
 2. SRP 原則： 單一的函數只做一個功能。
-3. 迪米特法則： 盡量不要與無關的物件產生關係。
-4. 提高內聚力，降低附著力。
-5. 變數命名應有意義，不要只是為了求短。
-6. 盡量少用全域變數。
-7. 程式風格要盡可能統一。
-8. 恰當的註解，並保持註解與程式的一致性。
-9. 避免使用奇技淫巧。
+  * SRP : Single Responsibility Principle
+3. 提高內聚力，降低附著力。
+4. 變數命名應有意義，不要只是為了求短。
+5. 盡量少用全域變數。
+6. 程式風格要盡可能統一。
+7. 恰當的註解，並保持註解與程式的一致性。
+8. 避免使用奇技淫巧。
+
+
+另外、物件導向也有一些設計準則可以依循
+
+1. 慎用繼承，可改用組合 (Composition) 代替
+2. LSP 原則: 子型態必須可以被父型態取代
+  * LSP : Liskove Substitution Principle
+  * 正例: Shape <= Circle, Rectangle
+  * 反例: Rectangle <= Square
+3. PLK 最小知識原則: 人命令狗，但不要命令狗的腿
+  * PLK: Principle of Least Knowledge
+  * 狗的腿由狗自己去命令操控
+4. 好萊塢原則: 低階元件不要呼叫高階元件
+  * Hollywood Principle
+  * 而是像驅動程式一樣，先註冊後由高階元件呼叫低階元件。
+5. OCP 開放封閉原則: 模組必須容易被改變，但卻不需要大改
+  * OCP: Open Closed Principle
+  * 使用依賴性注射、多型之類的技巧達成
+6. DIP 依賴反向原則：高階模組不應依賴低階模組，兩者必須依賴抽象層運作。
+  * DIP : Dependency Inversion Principle
+7. IoC 控制反轉原則: 使用依賴注射 DI 完成。
+  * IoC: Inversion of Control
+  * DI : Dependence Injection (以下列出三種 DI)
+  * 1. 建構子注入 (Constructor Injection)
+  * 2. 設定屬性注入 (Setter Injection)
+  * 3. 介面參數注入 (Interface Injection)
+8. SOI 介面分離原則: 採用 interface 避免多重繼承
+  *  SOI: Separation of Interface
+9. 迪米特法則： 盡量不要與無關的物件產生關係。
+  * 對被呼叫函式傳回的物件，不該再呼叫該物件內的方法
+  * 像是 ctxt.getOptions().getScratchDir().getAbsolutePath() 就違反迪米特法則。
+  * 但是 jQuery 那類傳回自身的鏈式語法，並沒有違反迪米特法則。
 
 ## 使用說明
 
