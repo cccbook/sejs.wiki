@@ -99,6 +99,7 @@ http://plantuml.com/class-diagram
 
 《類別圖》也表達類別之間的《繼承與使用關係》，以下是一個類別圖的案例。
 
+
 ```puml
 @startuml
 
@@ -162,6 +163,8 @@ Server *-- Model : model
 
 http://plantuml.com/sequence-diagram
 
+ 
+
 ```puml
 @startuml
 actor 使用者
@@ -201,6 +204,8 @@ UML 裡的《活動圖》(Activity Diagram) 其實就是《流程圖》，《活
 * http://plantuml.com/activity-diagram-beta
 
 以下是個《有迴圈的活動圖》
+
+
 
 ```puml
 @startuml

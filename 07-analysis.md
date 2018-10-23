@@ -164,6 +164,7 @@ BlogMVC: User Story
 
 UML 的使用個案圖，和 User Story 類似卻又有些不同，上述的 User Story 若表達成《使用案例圖》會是這樣：
 
+
 ```puml
 @startuml
 left to right direction
@@ -188,6 +189,7 @@ end note
 * http://plantuml.com/use-case-diagram
 
 接著讓我們用另一個案例 WebPos 系統作示範：
+
 
 ```puml
 @startuml
