@@ -214,6 +214,20 @@ Scrum 建議用 Burndown Chart (燃盡圖) 來管控專案進度，規劃並掌�
 
 ![](https://cccbook.github.io/sejs/docs/img/ProcessDataModeling.jpg)
 
+## 更新日誌 (Chang Log)
+
+雖然版本管理程式每次在 commit 時都會紀錄訊息，但是經常太過複雜，因此手動紀錄《更新日誌》也是有用的，《更新日誌》通常紀錄下列資訊。
+
+1. 通常更新日誌最新的版本在上面，最舊的在下面。
+2. 通常日期採用 'YYYY-MM-DD' 這種規範。
+3. 每一個軟體的版本標記修改類型：
+  * Added : 添加新功能
+  * Changed : 功能變更
+  * Deprecated : 未來會刪除某些功能
+  * Removed : 刪除了某些功能
+  * Fixed : 修正的 bug
+  * Security: 修正了安全相關的 bug
+
 ## 結語
 
 即使對軟體開發模式已經有所理解，也絕不代表開發就會一切順利，軟體開發是一項艱鉅的任務，歷史上有很多軟體專案失敗的案例 (反過來說、其實成功的案例是少數)。

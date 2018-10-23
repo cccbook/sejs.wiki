@@ -7,6 +7,113 @@
 > 1. [Cheetsheet -- PlantUML 的快速學習小抄](http://ogom.github.io/draw_uml/plantuml/)
 > 2. http://plantuml.com/
 
+## 使用個案
+
+```puml
+@startuml
+left to right direction
+actor 客戶接待
+actor 客戶
+rectangle 訂單建立 {
+  客戶 -- (創建訂單)
+  客戶 -- (檢查訂單)
+  客戶 -- (修改訂單)
+  客戶 -- (確認訂單)
+  客戶接待 -up- (創建訂單)
+  客戶接待 -up- (檢查訂單)
+  客戶接待 -up- (修改訂單)
+  客戶接待 -up- (確認訂單)
+}
+
+actor 倉庫管理員
+actor 運送公司
+actor 會計系統
+actor 庫存系統
+rectangle 訂單處理 {
+  倉庫管理員 -- (寄送 email)
+  倉庫管理員 -- (填寫產品)
+  運送公司 -- (出貨運送)
+  會計系統 -- (信用查核)
+  會計系統 -- (收費)
+  庫存系統 -- (檢查存貨)
+}
+
+@enduml
+```
+
+## 活動圖
+
+有泳道 (Swimlane) 的活動圖：
+
+```puml
+@startuml
+|Swimlane1|
+start
+:foo1;
+|#AntiqueWhite|Swimlane2|
+:foo2;
+:foo3;
+|Swimlane1|
+:foo4;
+|Swimlane2|
+:foo5;
+stop
+@enduml
+```
+
+更詳細的案例：
+
+```puml
+@startuml
+|顧客|
+  start
+  :創建訂單;
+|顧客接待|
+  :檢查訂單;
+fork
+  |會計系統|
+  :信用查核;
+  if (信用良好?) then (是)
+  else (否)
+    |顧客接待|
+    :拒絕訂單;
+    stop
+  endif
+fork again
+  |庫存系統|
+  :檢查庫存;
+  if (庫存足夠?) then (是)
+  else (否)
+    |倉庫管理員|
+    :取消訂單;
+    stop
+  endif
+end fork
+|顧客|
+  if (是否改單?) then (是)
+    :修改訂單;
+  else (否)
+  endif
+|顧客接待|
+  :確認訂單;
+|倉庫管理員|
+  :貨品裝箱;
+fork
+  |倉庫管理員|
+  :寄送郵件;
+fork again
+  |會計系統|
+  :收費;
+fork again
+  |運送公司|
+  :出貨運送;
+  stop
+end fork
+|倉庫管理員|
+  stop
+@enduml
+```
+
 ## Markdown Preview Enhanced
 
 此 VsCode 的插件支援 PlantUML 的立即檢視與匯出。
