@@ -6,8 +6,8 @@
 04. [GIT 合作](04-git)
 05. [品質管控](05-quality)
 06. [軟體專案](06-project)
-07. [系統分析](07-analysis)
-08. [系統設計](08-design)
+07. [系統分析](07-analysis_)
+08. [系統設計](08-design_)
 09. [程式實作](09-implement)
 10. [系統測試](10-verify)
 11. [上線營運](11-operation)
@@ -19,6 +19,6 @@
 
 ## 案例
 1. [網誌系統](C1-blog)
-    * [經典網誌](C1.1-blogMvc)
+    * [經典網誌](C1.1-blogMvc_)
     * [AJAX網誌](C1.2-blogAjax)
 2. [WebPos系統](C2-WebPos)
