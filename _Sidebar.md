@@ -13,7 +13,12 @@
 11. [上線營運](11-operation)
 
 ## 附錄
-1. [案例:網誌系統](C1-blog)
+1. [UML 圖形建模](A1-uml)
+2. [JavaScript 的設計模式](A2-designPattern)
+3. [Refactor 代碼重構](A3-refactor)
+
+## 案例
+1. [網誌系統](C1-blog)
     * [經典網誌](C1.1-blogMvc)
     * [AJAX網誌](C1.2-blogAjax)
-2. [案例:WebPos系統](C2-WebPos)
+2. [WebPos系統](C2-WebPos)
