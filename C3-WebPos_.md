@@ -90,12 +90,12 @@ WebPos 是一個《網路銷售時點系統》，結合了 《銷售時點系統
 使用個案 -- 客戶
   
 
-![](../assets/5fb85d2b4078b0736320e44abda8d2770.png?0.9386129207941958)  
+![](https://cccbook.github.io/sejs/docs/assets/5fb85d2b4078b0736320e44abda8d2770.png?0.9386129207941958)  
   
 使用個案 - 店主
   
 
-![](../assets/5fb85d2b4078b0736320e44abda8d2771.png?0.8757603569470527)  
+![](https://cccbook.github.io/sejs/docs/assets/5fb85d2b4078b0736320e44abda8d2771.png?0.8757603569470527)  
   
 《使用個案圖》完成之後，就可以進一步深入更詳細的《使用個案描述》。
   
@@ -209,7 +209,7 @@ iPos 的《訂購介面》就是一個比較特殊的畫面，我找不到類似
   
   
 
-![](../assets/5fb85d2b4078b0736320e44abda8d2772.png?0.6883555401151997)  
+![](https://cccbook.github.io/sejs/docs/assets/5fb85d2b4078b0736320e44abda8d2772.png?0.6883555401151997)  
   
   
 ## 循序圖
@@ -220,35 +220,35 @@ iPos 的《訂購介面》就是一個比較特殊的畫面，我找不到類似
 使用者: 店主 + 客戶
   
 
-![](../assets/5fb85d2b4078b0736320e44abda8d2773.png?0.15842586050861196)  
+![](https://cccbook.github.io/sejs/docs/assets/5fb85d2b4078b0736320e44abda8d2773.png?0.15842586050861196)  
   
 個案：設定商店資料
   
 使用者 : 店主
   
 
-![](../assets/5fb85d2b4078b0736320e44abda8d2774.png?0.05787078251797717)  
+![](https://cccbook.github.io/sejs/docs/assets/5fb85d2b4078b0736320e44abda8d2774.png?0.05787078251797717)  
   
 個案：搜尋商店/下單
   
 使用者 : 店主 + 客戶
   
 
-![](../assets/5fb85d2b4078b0736320e44abda8d2775.png?0.08121401075778634)  
+![](https://cccbook.github.io/sejs/docs/assets/5fb85d2b4078b0736320e44abda8d2775.png?0.08121401075778634)  
   
 個案：連續選取商品後下訂單
   
 使用者 : 店主 + 客戶
   
 
-![](../assets/5fb85d2b4078b0736320e44abda8d2776.png?0.5905809431138018)  
+![](https://cccbook.github.io/sejs/docs/assets/5fb85d2b4078b0736320e44abda8d2776.png?0.5905809431138018)  
   
 個案：商店報表
   
 使用者 : 店主 + 客戶
   
 
-![](../assets/5fb85d2b4078b0736320e44abda8d2777.png?0.9069062753744992)  
+![](https://cccbook.github.io/sejs/docs/assets/5fb85d2b4078b0736320e44abda8d2777.png?0.9069062753744992)  
   
 ## 演算法
   

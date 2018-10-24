@@ -43,7 +43,7 @@ UML 的使用個案圖，和 Scrum 中的 User Story 用途類似，只是表達
   
   
 
-![](../assets/6470f1c37e1a52f947d41a40f4b43c900.png?0.1148582501472104)  
+![](https://cccbook.github.io/sejs/docs/assets/6470f1c37e1a52f947d41a40f4b43c900.png?0.1148582501472104)  
   
 ## 設計
   
@@ -67,7 +67,7 @@ BlogMVC 採用經典網站設計方式，也就是全部的資訊都在 Server �
   
   
 
-![](../assets/6470f1c37e1a52f947d41a40f4b43c901.png?0.1712525031583476)  
+![](https://cccbook.github.io/sejs/docs/assets/6470f1c37e1a52f947d41a40f4b43c901.png?0.1712525031583476)  
   
 ## 循序圖
   
@@ -75,7 +75,7 @@ BlogMVC 採用經典網站設計方式，也就是全部的資訊都在 Server �
 類別與函數都確定後，就可以用《循序圖》描述詳細的互動關係。
   
 
-![](../assets/6470f1c37e1a52f947d41a40f4b43c902.png?0.26046057843603143)  
+![](https://cccbook.github.io/sejs/docs/assets/6470f1c37e1a52f947d41a40f4b43c902.png?0.26046057843603143)  
   
 ## BDD 測試
   
@@ -92,7 +92,7 @@ BlogMVC 採用經典網站設計方式，也就是全部的資訊都在 Server �
 若使用 UML 當中的《循序圖》(Sequence Diagram) 描述該案例，則可繪製出下列的《測試案例循序圖》：
   
 
-![](../assets/6470f1c37e1a52f947d41a40f4b43c903.png?0.5321331788518635)  
+![](https://cccbook.github.io/sejs/docs/assets/6470f1c37e1a52f947d41a40f4b43c903.png?0.5321331788518635)  
   
 透過這樣的分析，要寫出測試程式 test.js 就容易了。
   

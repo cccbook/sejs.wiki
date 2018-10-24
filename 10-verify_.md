@@ -89,7 +89,7 @@ BlogMVC 這樣的《簡易網誌系統》，若寫成 [RESTful](https://zh.wikip
 若使用 UML 當中的《循序圖》(Sequence Diagram) 描述該案例，則可繪製出下列循序圖：
   
 
-![](../assets/94f0adf3e963b0f96a5b268f39e46e0a0.png?0.35868434723440545)  
+![](https://cccbook.github.io/sejs/docs/assets/94f0adf3e963b0f96a5b268f39e46e0a0.png?0.35868434723440545)  
   
 ### BlogMVC 測試程式
   
