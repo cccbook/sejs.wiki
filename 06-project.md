@@ -228,6 +228,18 @@ Scrum 建議用 Burndown Chart (燃盡圖) 來管控專案進度，規劃並掌�
   * Fixed : 修正的 bug
   * Security: 修正了安全相關的 bug
 
+## 開發的過程與產出
+
+如果以 UML 的角度，整個系統開發過程，通常會有下列產出。
+
+1. 需求分析：需求定義 => Use Case (User Story) => 系統架構 (Architecture)
+2. 系統分析：粗略類別圖 => 粗略循序圖 => (合作圖 , 狀態圖, 物件圖)
+3. 系統設計：精緻類別圖 => 精緻循序圖 => (套件圖、元件圖、佈署圖) => UI 畫面
+4. 程式實作：程式碼、資料庫
+5. 測試驗證：單元測試、整合測試、系統測試
+
+當然其中有些會依專案不同而調整，例如若採用 TDD ，那麼應該《先寫測試再寫程式》，很多人也會《一邊寫測試一邊寫程式》，當然各式各樣的做法也都有，我曾經對此問題做過一次 [《臉書調查》](https://www.facebook.com/groups/programmerMagazine/permalink/2347344065282296/) 。
+
 ## 結語
 
 即使對軟體開發模式已經有所理解，也絕不代表開發就會一切順利，軟體開發是一項艱鉅的任務，歷史上有很多軟體專案失敗的案例 (反過來說、其實成功的案例是少數)。
@@ -248,12 +260,67 @@ Scrum 建議用 Burndown Chart (燃盡圖) 來管控專案進度，規劃並掌�
 
 因此、我們還是需要軟體工程，還是需要透過《分析、設計、寫程式、測試、團隊合作》等等手段，完成我們想要的軟體。
 
-## 練習 1 -- 團隊建立
+## 練習
 
-接下來的練習我們將以 iChat 這個聊天室專案為對象
+### 練習 1 -- 經典網誌系統
+
+* https://github.com/cccbook/sejs/tree/master/project/blogMvc
+
+1. 請安裝該網誌系統
+    * npm i
+2. 請學會使用該網誌系統
+    * npm run start
+3. 請學會測試該網誌系統
+    * npm run test
+
+```
+PS D:\course\sejs\project\blogMvc> npm i
+
+added 121 packages in 19.534s
+PS D:\course\sejs\project\blogMvc> npm run start
+
+> blogmvc@0.0.1 start D:\course\sejs\project\blogMvc
+> node server
+
+Server run at http://localhost:3000
+要終止批次工作嗎 (Y/N)? y
+PS D:\course\sejs\project\blogMvc> npm run test
+
+> blogmvc@0.0.1 test D:\course\sejs\project\blogMvc
+> mocha
+
+
+
+  簡易網誌系統
+    GET /
+  <-- GET /
+  --> GET / 200 89ms 1.13kb
+      √ 內文標題應該為《貼文列表》，而且只有 0 則貼文 (246ms)
+    POST /post
+  <-- POST /post
+  --> POST /post 302 91ms 33b
+      √ 應該會創建新貼文，然後轉址到根目錄 / (120ms)
+    GET /post/0
+  <-- GET /post/0
+  --> GET /post/0 200 4ms 1.02kb
+      √ 應該會看到第 0 則貼文
+
+
+  3 passing (453ms)
+```
+
+### 練習 2 -- 團隊建立 (開發經典網誌系統的下一版)
+
+接下來的練習我們將以《經典網誌系統》的下一版開發為例，學習軟體工程的各個面向。
 
 1. 請分成 2-4 人一組
-2. 請決定你們將採用哪種開發模式
-3. 請分配角色 (Product Owner, Scrum Master, Developer, ....)
-4. 請寫出您的開發時程表
-5. 請寫出第一個 Sprint 所要做的事情與職務分配。
+2. 請決定下一版的功能
+    * 若不知道要做甚麼，就將經典網誌系擴充為多人網誌系統。
+    * 下一版先可以提供《每個人都能有自己的留言板》為目標。
+3. 請決定你們將採用哪種開發模式
+    * 若採用敏捷方式：註冊、登入、登出功能可以先跳過，留到之後再做。
+    * 若採用瀑布方式：請一次規劃出完整系統的功能並實作之。
+4. 請分配角色 (Product Owner, Scrum Master, Developer, ....)
+5. 請寫出第一個《螺旋》(敏捷方法可能就是 Sprint) 所要做的事情與職務分配。
+6. 請開始做《分析、設計、實作、驗證》的事情，完整的下一版專案。
+    * 若不知如何開始，請參考 7, 8, 9, 10 章
