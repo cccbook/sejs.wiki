@@ -250,12 +250,9 @@ UML 的使用個案圖，和 User Story 類似卻又有些不同，上述的 Use
 因此在敏捷開發方法當中，就乾脆不區分這些階段，甚至也不區分職務，每個人都要負責《寫程式、測試、分析、設計、佈署》等等工作。
   
 ## 練習
-  
-  
-  
+
 ### 練習 1 -- 使用 PlantUML
-  
-  
+
 1. 安裝 PlantUML
   * http://plantuml.com/
 2. 安裝 VsCode 的 Markdown Preview Enhanced 插件
@@ -273,12 +270,26 @@ UML 的使用個案圖，和 User Story 類似卻又有些不同，上述的 Use
   * https://shd101wyy.github.io/markdown-preview-enhanced/#/zh-tw/ebook
   
   
-### 練習 2 -- iChat 系統分析
-  
-  
-0. 請設計一個聊天系統 iChat
-1. 請寫出 iChat 的使用個案，並畫出使用個案圖。
-2. 請根據 usecase 繪出 iChat 的循序圖 ...
-3. 請寫出或繪出 iChat 的類別圖 (有幾個類別，分別有哪些函數)
-4. 請設計出 iChat 的使用者介面，搭配 usecase 與 sequence diagram. 
+### 練習 2 -- blogAjax 的 UML 圖形
+
+* https://github.com/cccbook/sejs/tree/master/project/blogAjax
+
+請根據 blogAjax 專案，畫出下列 UML 圖形
+
+1. 請畫出 blogAjax 的使用個案圖
+2. 請畫出 blogAjax 的類別圖
+3. 請畫出 blogAjax 的循序圖
+
+### 練習 3 -- blogMVC 下一版的 UML 圖形
+
+* https://github.com/cccbook/sejs/tree/master/project/blogAjax
+
+1. 請對 blogMVC 下一版進行系統分析
+2. 請寫下 blogMVC 下一版系統分析的產出
+    * 使用個案圖 或 User Story
+    * 類別圖或直接寫出 class 程式的成員
+    * 循序圖或用更詳細的 User Story 進行描述
+3. 將你的結果上傳到自己 se107a 專案的 github 上，或者放在網路上可直接看到的地方。
+    * 貼上成果連結。
+
   
