@@ -254,18 +254,21 @@ UML 的使用個案圖，和 User Story 類似卻又有些不同，上述的 Use
 ### 練習 1 -- 使用 PlantUML
 
 1. 安裝 PlantUML
-  * http://plantuml.com/
+    * http://plantuml.com/
 2. 安裝 VsCode 的 Markdown Preview Enhanced 插件
-  * Markdown Preview Enhanced 對 Markdown 按 Ctrl-K-V 可以預覽
-  * Markdown Preview Enhanced 支援很多功能，請參考：https://shd101wyy.github.io/markdown-preview-enhanced/#/zh-tw/
-  * 單獨的 PlantUML 的副檔名必須要是 puml 才能正確顯示。(預覽用 Alt-D)
+    * Markdown Preview Enhanced 對 Markdown 按 Ctrl-K-V 可以預覽
+    * Markdown Preview Enhanced 支援很多功能，請參考：https://shd101wyy.github.io/markdown-preview-enhanced/#/zh-tw/
+3. 安裝 Graphviz 才能顯示 plantUML 圖形
+    * mac 安裝用 brew install graphviz
+    * windows 請安裝 Stable 版 (ex: [Stable 2.38 Windows install packages](https://graphviz.gitlab.io/_pages/Download/Download_windows.html))
+    * 單獨的 PlantUML 的副檔名必須要是 puml 才能正確顯示。(預覽用 Alt-D)
   
 特別推薦：雖然一直在用，但仔細一看才發現Markdown Preview Enhanced 這個 vscode 插件功能是如此強大，根本神器阿！
 * 支援 markdown, plantUML, laTex
 * 還支援 Code Chunk, ER-Diagram, Matplotlib, tikz(畫電路圖) ...
-  * https://shd101wyy.github.io/markdown-preview-enhanced/#/zh-tw/code-chunk
+    * https://shd101wyy.github.io/markdown-preview-enhanced/#/zh-tw/code-chunk
 * 支援幻燈片
-  * https://shd101wyy.github.io/markdown-preview-enhanced/#/zh-tw/presentation
+    * https://shd101wyy.github.io/markdown-preview-enhanced/#/zh-tw/presentation
 * 支援寫電子書，用 pandoc 輸出
   * https://shd101wyy.github.io/markdown-preview-enhanced/#/zh-tw/ebook
   
