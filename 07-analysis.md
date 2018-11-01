@@ -39,18 +39,17 @@
 但是這些事情的困難度往往被低估，分析的時候經常會遭遇以下困難或疑點：
 
 1. 顧客方面的問題：
-  * 顧客一開始所提出的需求，往往不完全、太樂觀或過分受到老系統的影響；
-  * 顧客不明白他自己需要什麼
-  * 顧客不願將他們的需要固定在一系列寫在紙上的條例中
-  * 在價格和時間確定後，顧客堅持要求新的需要
-  * 分析者與顧客的通訊太緩慢
-  * 顧客不參加回顧或無法參加回顧
-  * 顧客缺乏技術上的知識
-  * 顧客缺乏對軟體開發的知識
+    * 顧客一開始所提出的需求，往往不完全、太樂觀或過分受到老系統的影響；
+    * 顧客不明白他自己需要什麼
+    * 顧客不願將他們的需要固定在一系列寫在紙上的條例中
+    * 在價格和時間確定後，顧客堅持要求新的需要
+    * 分析者與顧客的通訊太緩慢
+    * 顧客缺乏技術上的知識
+    * 顧客缺乏對軟體開發的知識
 2. 軟體開發者方面的問題：
-  * 軟體工程師與他們的顧客往往使用不同的詞彙，結果開發出來的軟體不符合顧客需求。
-  * 軟體開發者希望《系統功能簡單一致，或者可以重用現有的程式碼》，但顧客卻希望《能符合現有流程或習慣》。
-  * 軟體開發整不希望開發時經常修改規格，或者被客戶打擾而無法專注開發。
+    * 軟體工程師與他們的顧客往往使用不同的詞彙，結果開發出來的軟體不符合顧客需求。
+    * 軟體開發者希望《系統功能簡單一致，或者可以重用現有的程式碼》，但顧客卻希望《能符合現有流程或習慣》。
+    * 軟體開發整不希望開發時經常修改規格，或者被客戶打擾而無法專注開發。
 
 由於這兩方難以直接溝通，因此《系統分析師》就成了一個重要的角色！
 
@@ -147,9 +146,9 @@ BlogMVC: User Story
 
 1. 使用者可以檢視全部貼文列表
 2. 使用者可以新增一筆貼文
-  * 貼文按照新增時間由舊到新列出
+    * 貼文按照新增時間由舊到新列出
 3. 使用者可以檢視單一貼文內容
-  * 包含標題 title 與內容 content
+    * 包含標題 title 與內容 content
 
 > 進階閱讀：  
 > 1. https://en.wikipedia.org/wiki/User_story
@@ -276,11 +275,11 @@ note right of 登入 : 第一版不支援\nFacebook\nGoogle\n登入
 ### 練習 1 -- 使用 PlantUML
 
 1. 安裝 PlantUML
-  * http://plantuml.com/
+    * http://plantuml.com/
 2. 安裝 VsCode 的 Markdown Preview Enhanced 插件
-  * Markdown Preview Enhanced 對 Markdown 按 Ctrl-K-V 可以預覽
-  * Markdown Preview Enhanced 支援很多功能，請參考：https://shd101wyy.github.io/markdown-preview-enhanced/#/zh-tw/
-  * 單獨的 PlantUML 的副檔名必須要是 puml 才能正確顯示。(預覽用 Alt-D)
+    * Markdown Preview Enhanced 對 Markdown 按 Ctrl-K-V 可以預覽
+    * Markdown Preview Enhanced 支援很多功能，請參考：https://shd101wyy.github.io/markdown-preview-enhanced/#/zh-tw/
+    * 單獨的 PlantUML 的副檔名必須要是 puml 才能正確顯示。(預覽用 Alt-D)
 
 特別推薦：雖然一直在用，但仔細一看才發現Markdown Preview Enhanced 這個 vscode 插件功能是如此強大，根本神器阿！
 * 支援 markdown, plantUML, laTex

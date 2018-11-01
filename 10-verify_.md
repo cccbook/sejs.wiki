@@ -8,7 +8,7 @@
 ## 第一部分： Server 端的測試
   
   
-在本章的第一部分中，我們將以 node.js 為主，介紹如何用 supertest 進行傳統型 Server 網站測試！
+在本章的第一部分中，我們將介紹如何用 mocha + supertest 進行傳統型 Server 網站測試！
   
 ### supertest
   
@@ -80,16 +80,22 @@ url= /
 BlogMVC 這樣的《簡易網誌系統》，若寫成 [RESTful](https://zh.wikipedia.org/zh-tw/%E8%A1%A8%E7%8E%B0%E5%B1%82%E7%8A%B6%E6%80%81%E8%BD%AC%E6%8D%A2 ) 形式的表達方式，可以描述如下：
   
 * GET / : 
-  * 傳回《貼文列表》\n目前只有 0 則貼文
+    * 傳回《貼文列表》\n目前只有 0 則貼文
 * POST /post/ : body={ title: '貼文 0', body: '內容 0' }
-  * 應該會創建新貼文 (post 0)，然後轉址到根目錄 / 後顯示《貼文列表》
+    * 應該會創建新貼文 (post 0)，然後轉址到根目錄 / 後顯示《貼文列表》
 * GET /post/0 : 
-  * 應該會看到第 0 則貼文
+    * 應該會看到第 0 則貼文
   
 若使用 UML 當中的《循序圖》(Sequence Diagram) 描述該案例，則可繪製出下列循序圖：
   
 
-![](https://cccbook.github.io/sejs/docs/assets/94f0adf3e963b0f96a5b268f39e46e0a0.png?0.35868434723440545)  
+```
+Error: ImageMagick is required to be installed to convert svg to png.
+Error: Command failed: convert C:\Users\user\AppData\Local\Temp\mume-svg118101-6848-13vcn5g.d4hbg.svg D:\course\sejs\docs\assets\63ec38b4bb4e9ff32f7c2c9dceb49ac20.png
+�ѼƵL�� - D:\course\sejs\docs\assets\63ec38b4bb4e9ff32f7c2c9dceb49ac20.png
+
+```  
+
   
 ### BlogMVC 測試程式
   
@@ -178,7 +184,7 @@ PS D:\course\sejs\project\blogMvc> mocha
 ## 第二部分：包含 AJAX 的網站之測試
   
   
-對於新一代強調瀏覽器功能，具有《使用者介面互動 JavaScript》的 AJAX (web 2.0) 程式而言，supertest 就無能為力了，此時我們可以引入像 Puppetter、 Selenium 等這類的《隱形瀏覽器》(Headless Browser)，透過程式去操控《隱形瀏覽器》來測試網站，而不是每次都用手工去測試，這樣會耗費大量的人力，吃力又不討好！
+對於新一代強調瀏覽器功能，具有《使用者介面互動與前端 JavaScript》的 AJAX (web 2.0) 程式而言，supertest 就無能為力了，此時我們可以引入像 Puppetter、 Selenium 等這類的《隱形瀏覽器》(Headless Browser)，透過程式去操控《隱形瀏覽器》來測試網站，而不是每次都用手工去測試，這樣會耗費大量的人力，吃力又不討好！
   
 ### 測試程式
   
@@ -291,32 +297,45 @@ create:save=> { title: 'aaa',
   
 > 進階參考: [几款Android 应用自动化测试工具](https://blog.csdn.net/hebbely/article/details/78901466 )
   
+## 練習
   
-## 練習 1 -- Server 專案的建立與測試
+  
+### 練習 1 -- Supertest 測試初體驗
   
   
 1. 請找出 koa 的官網並閱讀之
-  * https://koajs.com/
-  * https://github.com/koajs/koa
+    * https://koajs.com/
+    * https://github.com/koajs/koa
 2. 請找出 koa 的官方範例並閱讀 README.md
-  * https://github.com/koajs/examples
+    * https://github.com/koajs/examples
 3. 請閱讀 hello-world 範例並執行之
-  * https://github.com/koajs/examples/tree/master/hello-world
-  * node app.js
+    * https://github.com/koajs/examples/tree/master/hello-world
+    * node app.js
 4. 請用 mocha + supertest 測試 hello 範例
-  * mocha test.js
-5. 請閱讀 blog 範例並執行之
-  * https://github.com/koajs/examples/tree/master/blog
-6. 請用 mocha + supertest 測試 blog 範例
-  * mocha bddTest.js
-  * mocha tddTest.js
-7. 請閱讀修改過的 blogEs6 範例並執行之
-  * https://github.com/cccnqu/se107a/tree/master/example/05-server/02-blogEs6
-8. 請用 mocha + supertest 測試 blogEs6 範例
-  * mocha tddTest.js
-9. 請閱讀用 MVC 模式修改過的 blogMvc 範例並執行之
-  * https://github.com/cccnqu/se107a/tree/master/example/05-server/03-blogMvc
-10. 請用 mocha + supertest 測試 blogMvc 範例
-  * mocha tddTest.js
+    * mocha test.js
+  
+  
+### 練習 2 -- 經典網誌 Blog 的 supertest 測試
+  
+  
+1. 請閱讀 blog 範例並執行之
+    * https://github.com/koajs/examples/tree/master/blog
+2. 請用 mocha + supertest 測試 blog 範例
+    * mocha test.js
+3. 請閱讀修改過的 blogMVC 範例並執行之
+    * https://github.com/cccbook/sejs/tree/master/project/blogMVC
+4. 請用 mocha + supertest 測試 blogMVC 範例
+    * mocha test.js
+  
+  
+### 練習 3 -- 使用 puppeteer 測試 BlogAjax 網誌系統
+  
+  
+1. 請執行 blogAjax 範例
+    * https://github.com/cccbook/sejs/tree/master/project/blogAjax
+1. 請閱讀 blogAjax 的原始碼
+    * https://github.com/cccbook/sejs/tree/master/project/blogAjax
+4. 請用 mocha + puppeteer 測試 blogAjax 範例
+    * mocha test.js
   
   

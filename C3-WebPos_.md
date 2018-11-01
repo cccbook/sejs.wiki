@@ -4,18 +4,18 @@
 WebPos 是一個《網路銷售時點系統》，結合了 《銷售時點系統POS》與《網路購物》兩種特色。
   
 1. WebPos 具有《店主》與《客戶》兩種《使用者》。
-  * 使用者的《身分類別》可能是《店主》或《客戶》
+    * 使用者的《身分類別》可能是《店主》或《客戶》
 2. WebPos 具有《註冊/登入/登出》功能。
-  * 使用者《註冊》完《帳號，密碼、身分類別》，成功後才能進行《登入》
-  * 一開始先不需要支援《Facebook、Google 登入》，第二版之後才考慮
+    * 使用者《註冊》完《帳號，密碼、身分類別》，成功後才能進行《登入》
+    * 一開始先不需要支援《Facebook、Google 登入》，第二版之後才考慮
 3. 《店主》登入後可以設定《商店資料》，包含《商店名稱，產品項目與價格》
 4. 《客戶》不需登入就可以《搜尋商店》 (搜尋的顯示結果可呈現為 1. 商店列表 2. 商店地圖)
 5. 《店主》與《客戶》都可以《下訂單》
-  * 店主下訂單比較像 POS 系統的用法
-  * 客戶下訂單則比較像《網路購物》的作法
+    * 店主下訂單比較像 POS 系統的用法
+    * 客戶下訂單則比較像《網路購物》的作法
 6. 檢視報表
-  * 店主可以檢視《商店報表》，以瞭解《當日/歷史/未取貨》等報表資訊。
-  * 客戶可以檢視《客戶報表》，以瞭解自己的《已取貨/未取貨》紀錄。
+    * 店主可以檢視《商店報表》，以瞭解《當日/歷史/未取貨》等報表資訊。
+    * 客戶可以檢視《客戶報表》，以瞭解自己的《已取貨/未取貨》紀錄。
   
   
 ## WebPos 的需求分析
@@ -90,12 +90,24 @@ WebPos 是一個《網路銷售時點系統》，結合了 《銷售時點系統
 使用個案 -- 客戶
   
 
-![](https://cccbook.github.io/sejs/docs/assets/5fb85d2b4078b0736320e44abda8d2770.png?0.9386129207941958)  
+```
+Error: ImageMagick is required to be installed to convert svg to png.
+Error: Command failed: convert C:\Users\user\AppData\Local\Temp\mume-svg118101-6848-186z0m6.l7sx.svg D:\course\sejs\docs\assets\15b1c935482182a02e0598e03077b2700.png
+�ѼƵL�� - D:\course\sejs\docs\assets\15b1c935482182a02e0598e03077b2700.png
+
+```  
+
   
 使用個案 - 店主
   
 
-![](https://cccbook.github.io/sejs/docs/assets/5fb85d2b4078b0736320e44abda8d2771.png?0.8757603569470527)  
+```
+Error: ImageMagick is required to be installed to convert svg to png.
+Error: Command failed: convert C:\Users\user\AppData\Local\Temp\mume-svg118101-6848-jo550h.sbwsg.svg D:\course\sejs\docs\assets\15b1c935482182a02e0598e03077b2700.png
+�ѼƵL�� - D:\course\sejs\docs\assets\15b1c935482182a02e0598e03077b2700.png
+
+```  
+
   
 《使用個案圖》完成之後，就可以進一步深入更詳細的《使用個案描述》。
   
@@ -209,7 +221,13 @@ iPos 的《訂購介面》就是一個比較特殊的畫面，我找不到類似
   
   
 
-![](https://cccbook.github.io/sejs/docs/assets/5fb85d2b4078b0736320e44abda8d2772.png?0.6883555401151997)  
+```
+Error: ImageMagick is required to be installed to convert svg to png.
+Error: Command failed: convert C:\Users\user\AppData\Local\Temp\mume-svg118101-6848-98funw.55uvo.svg D:\course\sejs\docs\assets\15b1c935482182a02e0598e03077b2700.png
+�ѼƵL�� - D:\course\sejs\docs\assets\15b1c935482182a02e0598e03077b2700.png
+
+```  
+
   
   
 ## 循序圖
@@ -220,35 +238,65 @@ iPos 的《訂購介面》就是一個比較特殊的畫面，我找不到類似
 使用者: 店主 + 客戶
   
 
-![](https://cccbook.github.io/sejs/docs/assets/5fb85d2b4078b0736320e44abda8d2773.png?0.15842586050861196)  
+```
+Error: ImageMagick is required to be installed to convert svg to png.
+Error: Command failed: convert C:\Users\user\AppData\Local\Temp\mume-svg118101-6848-g0ranq.i9vtn.svg D:\course\sejs\docs\assets\15b1c935482182a02e0598e03077b2700.png
+�ѼƵL�� - D:\course\sejs\docs\assets\15b1c935482182a02e0598e03077b2700.png
+
+```  
+
   
 個案：設定商店資料
   
 使用者 : 店主
   
 
-![](https://cccbook.github.io/sejs/docs/assets/5fb85d2b4078b0736320e44abda8d2774.png?0.05787078251797717)  
+```
+Error: ImageMagick is required to be installed to convert svg to png.
+Error: Command failed: convert C:\Users\user\AppData\Local\Temp\mume-svg118101-6848-11xer6m.jfk2.svg D:\course\sejs\docs\assets\15b1c935482182a02e0598e03077b2700.png
+�ѼƵL�� - D:\course\sejs\docs\assets\15b1c935482182a02e0598e03077b2700.png
+
+```  
+
   
 個案：搜尋商店/下單
   
 使用者 : 店主 + 客戶
   
 
-![](https://cccbook.github.io/sejs/docs/assets/5fb85d2b4078b0736320e44abda8d2775.png?0.08121401075778634)  
+```
+Error: ImageMagick is required to be installed to convert svg to png.
+Error: Command failed: convert C:\Users\user\AppData\Local\Temp\mume-svg118101-6848-1cfd0zn.l9bh.svg D:\course\sejs\docs\assets\15b1c935482182a02e0598e03077b2700.png
+�ѼƵL�� - D:\course\sejs\docs\assets\15b1c935482182a02e0598e03077b2700.png
+
+```  
+
   
 個案：連續選取商品後下訂單
   
 使用者 : 店主 + 客戶
   
 
-![](https://cccbook.github.io/sejs/docs/assets/5fb85d2b4078b0736320e44abda8d2776.png?0.5905809431138018)  
+```
+Error: ImageMagick is required to be installed to convert svg to png.
+Error: Command failed: convert C:\Users\user\AppData\Local\Temp\mume-svg118101-6848-y902r9.li6f.svg D:\course\sejs\docs\assets\15b1c935482182a02e0598e03077b2700.png
+�ѼƵL�� - D:\course\sejs\docs\assets\15b1c935482182a02e0598e03077b2700.png
+
+```  
+
   
 個案：商店報表
   
 使用者 : 店主 + 客戶
   
 
-![](https://cccbook.github.io/sejs/docs/assets/5fb85d2b4078b0736320e44abda8d2777.png?0.9069062753744992)  
+```
+Error: ImageMagick is required to be installed to convert svg to png.
+Error: Command failed: convert C:\Users\user\AppData\Local\Temp\mume-svg118101-6848-1k4wnag.u433.svg D:\course\sejs\docs\assets\15b1c935482182a02e0598e03077b2700.png
+�ѼƵL�� - D:\course\sejs\docs\assets\15b1c935482182a02e0598e03077b2700.png
+
+```  
+
   
 ## 演算法
   

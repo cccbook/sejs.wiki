@@ -15,18 +15,18 @@
 WebPos 是一個《網路銷售時點系統》，結合了 《銷售時點系統POS》與《網路購物》兩種特色。
   
 1. WebPos 具有《店主》與《客戶》兩種《使用者》。
-  * 使用者的《身分類別》可能是《店主》或《客戶》
+    * 使用者的《身分類別》可能是《店主》或《客戶》
 2. WebPos 具有《註冊/登入/登出》功能。
-  * 使用者《註冊》完《帳號，密碼、身分類別》，成功後才能進行《登入》
-  * 一開始先不需要支援《Facebook、Google 登入》，第二版之後才考慮
+    * 使用者《註冊》完《帳號，密碼、身分類別》，成功後才能進行《登入》
+    * 一開始先不需要支援《Facebook、Google 登入》，第二版之後才考慮
 3. 《店主》登入後可以設定《商店資料》，包含《商店名稱，產品項目與價格》
 4. 《客戶》不需登入就可以《搜尋商店》 (搜尋的顯示結果可呈現為 1. 商店列表 2. 商店地圖)
 5. 《店主》與《客戶》都可以《下訂單》
-  * 店主下訂單比較像 POS 系統的用法
-  * 客戶下訂單則比較像《網路購物》的作法
+    * 店主下訂單比較像 POS 系統的用法
+    * 客戶下訂單則比較像《網路購物》的作法
 6. 檢視報表
-  * 店主可以檢視《商店報表》，以瞭解《當日/歷史/未取貨》等報表資訊。
-  * 客戶可以檢視《客戶報表》，以瞭解自己的《已取貨/未取貨》紀錄。
+    * 店主可以檢視《商店報表》，以瞭解《當日/歷史/未取貨》等報表資訊。
+    * 客戶可以檢視《客戶報表》，以瞭解自己的《已取貨/未取貨》紀錄。
   
   
 ## WebPos 的類別抽取
@@ -105,7 +105,13 @@ http://plantuml.com/class-diagram
   
   
 
-![](https://cccbook.github.io/sejs/docs/assets/e8b89d160a13cd4f3a07d09bda637e250.png?0.35343508934243384)  
+```
+Error: ImageMagick is required to be installed to convert svg to png.
+Error: Command failed: convert C:\Users\user\AppData\Local\Temp\mume-svg118101-6848-ylxa8l.mvy7l.svg D:\course\sejs\docs\assets\75714fd528d14700afcfd2e2f0756b720.png
+�ѼƵL�� - D:\course\sejs\docs\assets\75714fd528d14700afcfd2e2f0756b720.png
+
+```  
+
   
 ## 循序圖 -- 表達互動流程
   
@@ -117,7 +123,13 @@ http://plantuml.com/sequence-diagram
   
   
 
-![](https://cccbook.github.io/sejs/docs/assets/e8b89d160a13cd4f3a07d09bda637e251.png?0.6650483896151675)  
+```
+Error: ImageMagick is required to be installed to convert svg to png.
+Error: Command failed: convert C:\Users\user\AppData\Local\Temp\mume-svg118101-6848-1tdoydp.dj62.svg D:\course\sejs\docs\assets\75714fd528d14700afcfd2e2f0756b720.png
+�ѼƵL�� - D:\course\sejs\docs\assets\75714fd528d14700afcfd2e2f0756b720.png
+
+```  
+
   
 ## 活動圖 -- 表達流程安排
   
@@ -131,19 +143,37 @@ UML 裡的《活動圖》(Activity Diagram) 其實就是《流程圖》，《活
   
   
 
-![](https://cccbook.github.io/sejs/docs/assets/e8b89d160a13cd4f3a07d09bda637e252.png?0.3478331152051528)  
+```
+Error: ImageMagick is required to be installed to convert svg to png.
+Error: Command failed: convert C:\Users\user\AppData\Local\Temp\mume-svg118101-6848-q1lfok.7bna.svg D:\course\sejs\docs\assets\75714fd528d14700afcfd2e2f0756b720.png
+�ѼƵL�� - D:\course\sejs\docs\assets\75714fd528d14700afcfd2e2f0756b720.png
+
+```  
+
   
 活動圖也可以表達《並行處理》，以下是個範例：
   
 
-![](https://cccbook.github.io/sejs/docs/assets/e8b89d160a13cd4f3a07d09bda637e253.png?0.9735943355604897)  
+```
+Error: ImageMagick is required to be installed to convert svg to png.
+Error: Command failed: convert C:\Users\user\AppData\Local\Temp\mume-svg118101-6848-1vlcu86.yhu6.svg D:\course\sejs\docs\assets\75714fd528d14700afcfd2e2f0756b720.png
+�ѼƵL�� - D:\course\sejs\docs\assets\75714fd528d14700afcfd2e2f0756b720.png
+
+```  
+
   
 最後，我們用 WebPos 系統中一個比較複雜的實際案例，來展示活動圖與演算法之間的關係。
   
 個案：WebPos 連續選取商品後下訂單
   
 
-![](https://cccbook.github.io/sejs/docs/assets/e8b89d160a13cd4f3a07d09bda637e254.png?0.3145003090366416)  
+```
+Error: ImageMagick is required to be installed to convert svg to png.
+Error: Command failed: convert C:\Users\user\AppData\Local\Temp\mume-svg118101-6848-1y3n972.z1dp.svg D:\course\sejs\docs\assets\75714fd528d14700afcfd2e2f0756b720.png
+�ѼƵL�� - D:\course\sejs\docs\assets\75714fd528d14700afcfd2e2f0756b720.png
+
+```  
+
   
 其實、活動圖與演算法只是表現形式不同而已，上圖在 PlantUML 中的語法如下，您是否會覺得這根本就是一個演算法呢？
   
@@ -181,12 +211,24 @@ end
   
   
 
-![](https://cccbook.github.io/sejs/docs/assets/e8b89d160a13cd4f3a07d09bda637e255.png?0.44675696329791914)  
+```
+Error: ImageMagick is required to be installed to convert svg to png.
+Error: Command failed: convert C:\Users\user\AppData\Local\Temp\mume-svg118101-6848-gc8m1s.sgevt.svg D:\course\sejs\docs\assets\75714fd528d14700afcfd2e2f0756b720.png
+�ѼƵL�� - D:\course\sejs\docs\assets\75714fd528d14700afcfd2e2f0756b720.png
+
+```  
+
   
 以下是有合成狀態的狀態圖。
   
 
-![](https://cccbook.github.io/sejs/docs/assets/e8b89d160a13cd4f3a07d09bda637e256.png?0.5418468890180326)  
+```
+Error: ImageMagick is required to be installed to convert svg to png.
+Error: Command failed: convert C:\Users\user\AppData\Local\Temp\mume-svg118101-6848-4os5o0.mxl16.svg D:\course\sejs\docs\assets\75714fd528d14700afcfd2e2f0756b720.png
+�ѼƵL�� - D:\course\sejs\docs\assets\75714fd528d14700afcfd2e2f0756b720.png
+
+```  
+
   
 ## 實體關係圖 -- 關聯式資料庫專用
   
@@ -196,12 +238,24 @@ end
 關係的圖示符號：https://github.com/plantuml/plantuml/pull/31
   
 
-![](https://cccbook.github.io/sejs/docs/assets/e8b89d160a13cd4f3a07d09bda637e257.png?0.8468061590254559)  
+```
+Error: ImageMagick is required to be installed to convert svg to png.
+Error: Command failed: convert C:\Users\user\AppData\Local\Temp\mume-svg118101-6848-t9eneu.8blgc.svg D:\course\sejs\docs\assets\75714fd528d14700afcfd2e2f0756b720.png
+�ѼƵL�� - D:\course\sejs\docs\assets\75714fd528d14700afcfd2e2f0756b720.png
+
+```  
+
   
 更完整的範例 : https://gist.github.com/QuantumGhost/0955a45383a0b6c0bc24f9654b3cb561
   
 
-![](https://cccbook.github.io/sejs/docs/assets/e8b89d160a13cd4f3a07d09bda637e258.png?0.4917849713888929)  
+```
+Error: ImageMagick is required to be installed to convert svg to png.
+Error: Command failed: convert C:\Users\user\AppData\Local\Temp\mume-svg118101-6848-1feg5a3.w8b6.svg D:\course\sejs\docs\assets\75714fd528d14700afcfd2e2f0756b720.png
+�ѼƵL�� - D:\course\sejs\docs\assets\75714fd528d14700afcfd2e2f0756b720.png
+
+```  
+
   
 ## 介面設計
   

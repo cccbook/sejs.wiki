@@ -221,12 +221,12 @@ Scrum 建議用 Burndown Chart (燃盡圖) 來管控專案進度，規劃並掌�
 1. 通常更新日誌最新的版本在上面，最舊的在下面。
 2. 通常日期採用 'YYYY-MM-DD' 這種規範。
 3. 每一個軟體的版本標記修改類型：
-  * Added : 添加新功能
-  * Changed : 功能變更
-  * Deprecated : 未來會刪除某些功能
-  * Removed : 刪除了某些功能
-  * Fixed : 修正的 bug
-  * Security: 修正了安全相關的 bug
+    * Added : 添加新功能
+    * Changed : 功能變更
+    * Deprecated : 未來會刪除某些功能
+    * Removed : 刪除了某些功能
+    * Fixed : 修正的 bug
+    * Security: 修正了安全相關的 bug
 
 ## 開發的過程與產出
 

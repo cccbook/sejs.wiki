@@ -12,11 +12,11 @@
 BlogMVC 專案採用 MVC (Model-View-Controller) 模式，
 
 * Model : model.js
-  * 資料的存取
+    * 資料的存取
 * View : view.js
-  * 畫面的顯示
+    * 畫面的顯示
 * Controller : Server.js
-  * 伺服器主程式，採用 koa ，負責調用 model 與 view 
+    * 伺服器主程式，採用 koa ，負責調用 model 與 view 
 
 ## Server 主程式
 
@@ -212,28 +212,28 @@ V.show = function (post) {
 ## 練習 1 -- AJAX 專案的建立與測試
 
 1. 請學會使用 puppeteer
-  * https://github.com/GoogleChrome/puppeteer
+    * https://github.com/GoogleChrome/puppeteer
 2. 請閱讀 helloAjax 的原始碼並執行之
-  * https://github.com/cccnqu/se107a/tree/master/example/06-browser/01-puppeteer
+    * https://github.com/cccnqu/se107a/tree/master/example/06-browser/01-puppeteer
 3. 請用 mocha + puppeteer 測試 helloAjax
-  * mocha test.js
+    * mocha test.js
 4. 請閱讀 blogAjax 的原始碼並執行之
-  * https://github.com/cccnqu/se107a/tree/master/example/06-browser/03-blogAjax
+    * https://github.com/cccnqu/se107a/tree/master/example/06-browser/03-blogAjax
 5. 請用 mocha + puppeteer 測試 blogAjax
-  * mocha test.js
+    * mocha test.js
 
 附加
 
 1. 請學會使用 browserify
-  * https://github.com/cccnqu/se107a/tree/master/example/06-browser/10-browserify
+    * https://github.com/cccnqu/se107a/tree/master/example/06-browser/10-browserify
 2. 請學會使用 gulp
-  * https://github.com/cccnqu/se107a/tree/master/example/06-browser/11-gulp
+    * https://github.com/cccnqu/se107a/tree/master/example/06-browser/11-gulp
 3. 請學會使用 webpack
-  * https://github.com/cccnqu/se107a/tree/master/example/06-browser/12-webpack
+    * https://github.com/cccnqu/se107a/tree/master/example/06-browser/12-webpack
 4. 請學會使用 babel
-  * https://github.com/cccnqu/se107a/tree/master/example/06-browser/12-es6/
+    * https://github.com/cccnqu/se107a/tree/master/example/06-browser/12-es6/
 5. 請學會使用 rollup
-  * https://github.com/cccnqu/se107a/tree/master/example/06-browser/12-es6/03-rollup/
+    * https://github.com/cccnqu/se107a/tree/master/example/06-browser/12-es6/03-rollup/
 
 
 

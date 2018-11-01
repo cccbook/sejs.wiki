@@ -35,15 +35,21 @@ UML 的使用個案圖，和 Scrum 中的 User Story 用途類似，只是表達
   
 1. 使用者可以檢視全部貼文列表
 2. 使用者可以新增一筆貼文
-  * 貼文按照新增時間由舊到新列出
+    * 貼文按照新增時間由舊到新列出
 3. 使用者可以檢視單一貼文內容
-  * 包含標題 title 與內容 content
+    * 包含標題 title 與內容 content
   
 ### 使用個案圖
   
   
 
-![](https://cccbook.github.io/sejs/docs/assets/6470f1c37e1a52f947d41a40f4b43c900.png?0.1148582501472104)  
+```
+Error: ImageMagick is required to be installed to convert svg to png.
+Error: Command failed: convert C:\Users\user\AppData\Local\Temp\mume-svg118101-6848-2qdjo2.hs64k.svg D:\course\sejs\docs\assets\e5d6fccb0ca707bb23b55de1d3aedcb50.png
+�ѼƵL�� - D:\course\sejs\docs\assets\e5d6fccb0ca707bb23b55de1d3aedcb50.png
+
+```  
+
   
 ## 設計
   
@@ -56,18 +62,24 @@ BlogMVC 採用經典網站設計方式，也就是全部的資訊都在 Server �
 在 BlogMVC 專案中我們採用 MVC (Model-View-Controller) 模式，其中的 Controller 就是主程式 Server.js。
   
 * Model : model.js
-  * 資料的存取
+    * 資料的存取
 * View : view.js
-  * 畫面的顯示
+    * 畫面的顯示
 * Controller : Server.js
-  * 伺服器主程式，採用 koa 伺服端框架，負責調用 model 與 view 
+    * 伺服器主程式，採用 koa 伺服端框架，負責調用 model 與 view 
   
   
 ### 類別圖
   
   
 
-![](https://cccbook.github.io/sejs/docs/assets/6470f1c37e1a52f947d41a40f4b43c901.png?0.1712525031583476)  
+```
+Error: ImageMagick is required to be installed to convert svg to png.
+Error: Command failed: convert C:\Users\user\AppData\Local\Temp\mume-svg118101-6848-1bf84v6.tb0b.svg D:\course\sejs\docs\assets\e5d6fccb0ca707bb23b55de1d3aedcb50.png
+�ѼƵL�� - D:\course\sejs\docs\assets\e5d6fccb0ca707bb23b55de1d3aedcb50.png
+
+```  
+
   
 ## 循序圖
   
@@ -75,7 +87,13 @@ BlogMVC 採用經典網站設計方式，也就是全部的資訊都在 Server �
 類別與函數都確定後，就可以用《循序圖》描述詳細的互動關係。
   
 
-![](https://cccbook.github.io/sejs/docs/assets/6470f1c37e1a52f947d41a40f4b43c902.png?0.26046057843603143)  
+```
+Error: ImageMagick is required to be installed to convert svg to png.
+Error: Command failed: convert C:\Users\user\AppData\Local\Temp\mume-svg118101-6848-yh4sev.plth.svg D:\course\sejs\docs\assets\e5d6fccb0ca707bb23b55de1d3aedcb50.png
+�ѼƵL�� - D:\course\sejs\docs\assets\e5d6fccb0ca707bb23b55de1d3aedcb50.png
+
+```  
+
   
 ## BDD 測試
   
@@ -83,16 +101,22 @@ BlogMVC 採用經典網站設計方式，也就是全部的資訊都在 Server �
 以上《簡易網誌系統》測試的《使用者故事》，若寫成 [RESTful](https://zh.wikipedia.org/zh-tw/%E8%A1%A8%E7%8E%B0%E5%B1%82%E7%8A%B6%E6%80%81%E8%BD%AC%E6%8D%A2 ) 形式，可以寫成下列故事：
   
 * GET / : 
-  * 傳回《貼文列表》\n目前只有 0 則貼文
+    * 傳回《貼文列表》\n目前只有 0 則貼文
 * POST /post/ : body={ title: '貼文 0', body: '內容 0' }
-  * 應該會創建新貼文 (post 0)，然後轉址到根目錄 / 後顯示《貼文列表》
+    * 應該會創建新貼文 (post 0)，然後轉址到根目錄 / 後顯示《貼文列表》
 * GET /post/0 : 
-  * 應該會看到第 0 則貼文
+    * 應該會看到第 0 則貼文
   
 若使用 UML 當中的《循序圖》(Sequence Diagram) 描述該案例，則可繪製出下列的《測試案例循序圖》：
   
 
-![](https://cccbook.github.io/sejs/docs/assets/6470f1c37e1a52f947d41a40f4b43c903.png?0.5321331788518635)  
+```
+Error: ImageMagick is required to be installed to convert svg to png.
+Error: Command failed: convert C:\Users\user\AppData\Local\Temp\mume-svg118101-6848-jd7191.e7kv.svg D:\course\sejs\docs\assets\e5d6fccb0ca707bb23b55de1d3aedcb50.png
+�ѼƵL�� - D:\course\sejs\docs\assets\e5d6fccb0ca707bb23b55de1d3aedcb50.png
+
+```  
+
   
 透過這樣的分析，要寫出測試程式 test.js 就容易了。
   

@@ -78,7 +78,7 @@ Eslint 這類工具是可以訂製的，您可以自行決定那些問題要警�
 但是 StandardJS 則是不可訂製的，其實 StandardJS 是建築在 Eslint 之上，只是規定了一組標準語法，要求大家嚴格遵循而已，以下是 StandardJS 的官網。
 
 * https://standardjs.com/
-  * 中文版 -- https://standardjs.com/readme-zhtw.html
+    * 中文版 -- https://standardjs.com/readme-zhtw.html
 
 然後你可以在 Visual Studio Code 中安裝 StandardJs 的語法檢查器，就能在編輯的當下看到程式的問題。
 
@@ -129,9 +129,9 @@ success formatting 3 files with prettier-standard
 當然，也有些人是刻意搞怪，想要寫出很難看懂又可以執行的程式，甚至還舉辦比賽，以下的《國際C語言混亂程式碼大賽》就是一個世界盃的難懂代碼比賽，您或許會想挑戰看看！
 
 * [國際C語言混亂程式碼大賽](https://zh.wikipedia.org/wiki/%E5%9B%BD%E9%99%85C%E8%AF%AD%E8%A8%80%E6%B7%B7%E4%B9%B1%E4%BB%A3%E7%A0%81%E5%A4%A7%E8%B5%9B)
-  * http://blog.jobbole.com/93692/
-  * http://www0.us.ioccc.org/years.html
-  * http://nuccacafe.blogspot.com/2009/04/c-international-obfuscated-c-code.html
+    * http://blog.jobbole.com/93692/
+    * http://www0.us.ioccc.org/years.html
+    * http://nuccacafe.blogspot.com/2009/04/c-international-obfuscated-c-code.html
 
 ## 程式錯誤 (bug)
 
@@ -408,9 +408,9 @@ i!=1
 良好的模組化是提高程式品質的好方法，在設計函數模組時，記得遵循一些原則。像是：
 
 1. KISS 原則: 能簡單就不要複雜的
-  * KISS: Keep It Simple and Stupid
+    * KISS: Keep It Simple and Stupid
 2. SRP 原則： 單一的函數只做一個功能。
-  * SRP : Single Responsibility Principle
+    * SRP : Single Responsibility Principle
 3. 提高內聚力，降低附著力。
 4. 變數命名應有意義，不要只是為了求短。
 5. 盡量少用全域變數。
@@ -423,32 +423,32 @@ i!=1
 
 1. 慎用繼承，可改用組合 (Composition) 代替
 2. LSP 原則: 子型態必須可以被父型態取代
-  * LSP : Liskove Substitution Principle
-  * 正例: Shape <= Circle, Rectangle
-  * 反例: Rectangle <= Square
+    * LSP : Liskove Substitution Principle
+    * 正例: Shape <= Circle, Rectangle
+    * 反例: Rectangle <= Square
 3. PLK 最小知識原則: 人命令狗，但不要命令狗的腿
-  * PLK: Principle of Least Knowledge
-  * 狗的腿由狗自己去命令操控
+    * PLK: Principle of Least Knowledge
+    * 狗的腿由狗自己去命令操控
 4. 好萊塢原則: 低階元件不要呼叫高階元件
-  * Hollywood Principle
-  * 而是像驅動程式一樣，先註冊後由高階元件呼叫低階元件。
+    * Hollywood Principle
+    * 而是像驅動程式一樣，先註冊後由高階元件呼叫低階元件。
 5. OCP 開放封閉原則: 模組必須容易被改變，但卻不需要大改
-  * OCP: Open Closed Principle
-  * 使用依賴性注射、多型之類的技巧達成
+    * OCP: Open Closed Principle
+    * 使用依賴性注射、多型之類的技巧達成
 6. DIP 依賴反向原則：高階模組不應依賴低階模組，兩者必須依賴抽象層運作。
-  * DIP : Dependency Inversion Principle
+    * DIP : Dependency Inversion Principle
 7. IoC 控制反轉原則: 使用依賴注射 DI 完成。
-  * IoC: Inversion of Control
-  * DI : Dependence Injection (以下列出三種 DI)
-  * 1. 建構子注入 (Constructor Injection)
-  * 2. 設定屬性注入 (Setter Injection)
-  * 3. 介面參數注入 (Interface Injection)
+    * IoC: Inversion of Control
+    * DI : Dependence Injection (以下列出三種 DI)
+    * 1. 建構子注入 (Constructor Injection)
+    * 2. 設定屬性注入 (Setter Injection)
+    * 3. 介面參數注入 (Interface Injection)
 8. SOI 介面分離原則: 採用 interface 避免多重繼承
-  *  SOI: Separation of Interface
+    *  SOI: Separation of Interface
 9. 迪米特法則： 盡量不要與無關的物件產生關係。
-  * 對被呼叫函式傳回的物件，不該再呼叫該物件內的方法
-  * 像是 ctxt.getOptions().getScratchDir().getAbsolutePath() 就違反迪米特法則。
-  * 但是 jQuery 那類傳回自身的鏈式語法，並沒有違反迪米特法則。
+    * 對被呼叫函式傳回的物件，不該再呼叫該物件內的方法
+    * 像是 ctxt.getOptions().getScratchDir().getAbsolutePath() 就違反迪米特法則。
+    * 但是 jQuery 那類傳回自身的鏈式語法，並沒有違反迪米特法則。
 
 ## 使用說明
 

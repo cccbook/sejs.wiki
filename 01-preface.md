@@ -28,8 +28,8 @@
 > 進階參考: https://github.com/se107a/ccclodash
 
 1. 請安裝好開發環境，包含 node.js 與 Visual Studio Code
-  * https://nodejs.org/en/
-  * https://code.visualstudio.com/
+    * https://nodejs.org/en/
+    * https://code.visualstudio.com/
 
 2. 請寫一個 node.js 的程式 hello.js 印出 hello
 ```js
@@ -43,10 +43,10 @@ PS D:\course\sejs\example\01-preface\01-hello> node hello
 hello 你好！
 ```
 4. 請查看 lodash 套件
-  * https://lodash.com/
+    * https://lodash.com/
 
 5. 請用 npm i lodash 安裝該套件
-  * https://github.com/lodash/lodash
+    * https://github.com/lodash/lodash
 ```
 PS D:\course\sejs\example\01-preface\02-lodash> npm i lodash
 npm WARN npm npm does not support Node.js v10.11.0
