@@ -173,7 +173,7 @@ UML 的使用個案圖，和 User Story 類似卻又有些不同，上述的 Use
 
 ```
 Error: ImageMagick is required to be installed to convert svg to png.
-Error: Command failed: convert C:\Users\user\AppData\Local\Temp\mume-svg118101-6848-1180m7c.ebmi.svg D:\course\sejs\docs\assets\d6faad89f84acb96eff9da79e3cb1e620.png
+Error: Command failed: convert C:\Users\user\AppData\Local\Temp\mume-svg118101-6848-9ii7m4.9anq.svg D:\course\sejs\docs\assets\d6faad89f84acb96eff9da79e3cb1e620.png
 �ѼƵL�� - D:\course\sejs\docs\assets\d6faad89f84acb96eff9da79e3cb1e620.png
 
 ```  
@@ -189,7 +189,7 @@ Error: Command failed: convert C:\Users\user\AppData\Local\Temp\mume-svg118101-6
 
 ```
 Error: ImageMagick is required to be installed to convert svg to png.
-Error: Command failed: convert C:\Users\user\AppData\Local\Temp\mume-svg118101-6848-1djayd7.6nhf.svg D:\course\sejs\docs\assets\d6faad89f84acb96eff9da79e3cb1e620.png
+Error: Command failed: convert C:\Users\user\AppData\Local\Temp\mume-svg118101-6848-1nygvwy.61bl.svg D:\course\sejs\docs\assets\d6faad89f84acb96eff9da79e3cb1e620.png
 �ѼƵL�� - D:\course\sejs\docs\assets\d6faad89f84acb96eff9da79e3cb1e620.png
 
 ```  
