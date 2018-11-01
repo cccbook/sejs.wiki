@@ -105,7 +105,7 @@ http://plantuml.com/class-diagram
   
   
 
-![](https://cccbook.github.io/sejs/docs/assets/e8b89d160a13cd4f3a07d09bda637e250.png?0.7458406492837499)  
+![](https://cccbook.github.io/sejs/docs/assets/e8b89d160a13cd4f3a07d09bda637e250.png?0.432735292249149)  
   
 ## 循序圖 -- 表達互動流程
   
@@ -117,7 +117,7 @@ http://plantuml.com/sequence-diagram
   
   
 
-![](https://cccbook.github.io/sejs/docs/assets/e8b89d160a13cd4f3a07d09bda637e251.png?0.036026327841197414)  
+![](https://cccbook.github.io/sejs/docs/assets/e8b89d160a13cd4f3a07d09bda637e251.png?0.025001315200580798)  
   
 ## 活動圖 -- 表達流程安排
   
@@ -131,19 +131,19 @@ UML 裡的《活動圖》(Activity Diagram) 其實就是《流程圖》，《活
   
   
 
-![](https://cccbook.github.io/sejs/docs/assets/e8b89d160a13cd4f3a07d09bda637e252.png?0.06171389911725944)  
+![](https://cccbook.github.io/sejs/docs/assets/e8b89d160a13cd4f3a07d09bda637e252.png?0.2637145304550672)  
   
 活動圖也可以表達《並行處理》，以下是個範例：
   
 
-![](https://cccbook.github.io/sejs/docs/assets/e8b89d160a13cd4f3a07d09bda637e253.png?0.2133024866302604)  
+![](https://cccbook.github.io/sejs/docs/assets/e8b89d160a13cd4f3a07d09bda637e253.png?0.7260811032549785)  
   
 最後，我們用 WebPos 系統中一個比較複雜的實際案例，來展示活動圖與演算法之間的關係。
   
 個案：WebPos 連續選取商品後下訂單
   
 
-![](https://cccbook.github.io/sejs/docs/assets/e8b89d160a13cd4f3a07d09bda637e254.png?0.6950283160575459)  
+![](https://cccbook.github.io/sejs/docs/assets/e8b89d160a13cd4f3a07d09bda637e254.png?0.4993459886257354)  
   
 其實、活動圖與演算法只是表現形式不同而已，上圖在 PlantUML 中的語法如下，您是否會覺得這根本就是一個演算法呢？
   
@@ -181,12 +181,12 @@ end
   
   
 
-![](https://cccbook.github.io/sejs/docs/assets/e8b89d160a13cd4f3a07d09bda637e255.png?0.5938319334784457)  
+![](https://cccbook.github.io/sejs/docs/assets/e8b89d160a13cd4f3a07d09bda637e255.png?0.3175926406411922)  
   
 以下是有合成狀態的狀態圖。
   
 
-![](https://cccbook.github.io/sejs/docs/assets/e8b89d160a13cd4f3a07d09bda637e256.png?0.4866043082668796)  
+![](https://cccbook.github.io/sejs/docs/assets/e8b89d160a13cd4f3a07d09bda637e256.png?0.696714810639915)  
   
 ## 實體關係圖 -- 關聯式資料庫專用
   
@@ -196,12 +196,12 @@ end
 關係的圖示符號：https://github.com/plantuml/plantuml/pull/31
   
 
-![](https://cccbook.github.io/sejs/docs/assets/e8b89d160a13cd4f3a07d09bda637e257.png?0.019488559625354007)  
+![](https://cccbook.github.io/sejs/docs/assets/e8b89d160a13cd4f3a07d09bda637e257.png?0.0705639136431826)  
   
 更完整的範例 : https://gist.github.com/QuantumGhost/0955a45383a0b6c0bc24f9654b3cb561
   
 
-![](https://cccbook.github.io/sejs/docs/assets/e8b89d160a13cd4f3a07d09bda637e258.png?0.8759058429941631)  
+![](https://cccbook.github.io/sejs/docs/assets/e8b89d160a13cd4f3a07d09bda637e258.png?0.07350223247165899)  
   
 ## 介面設計
   
@@ -273,12 +273,12 @@ iPos 的《訂購介面》就是一個比較特殊的畫面，我找不到類似
   
 UML 還有其他圖形，您必須視情況使用之，當然您也可以不使用 UML，而是採用其他方式替代，只要對您的專案開發有幫助就行了！
   
-## 練習 1 -- iChat 設計
+## 練習 1 -- 經典網誌系統 Blog 設計 (下一版)
   
   
-1. 請畫出 iChat 的系統架構圖，並說明這樣配置的原因。
-2. 請選擇你所需要的存儲搭配，設計 iChat 的資料存儲架構 (例如 Redis + MongoDB) ...(並說明你採用這種搭配的理由)
+1. 請畫出 Blog 的系統架構圖，並說明這樣配置的原因。
+2. 請選擇你所需要的存儲搭配，設計 Blog 的資料存儲架構 (例如 Redis + MongoDB) ...(並說明你採用這種搭配的理由)
 3. 請設計出資料庫的結構 (包含表格、欄位、索引建、快取內容 ....)。
 4. 請寫出你所使用到的《設計模式》，並說明為何採用這樣的模式！
-5. 請設計出 iChat 的關鍵演算法。
+5. 請設計出 Blog 的關鍵演算法。
   

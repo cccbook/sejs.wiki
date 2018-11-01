@@ -171,7 +171,7 @@ UML 的使用個案圖，和 User Story 類似卻又有些不同，上述的 Use
   
   
 
-![](https://cccbook.github.io/sejs/docs/assets/291df12dfe069ae5fdaded0b59fd4d840.png?0.9854186219582193)  
+![](https://cccbook.github.io/sejs/docs/assets/291df12dfe069ae5fdaded0b59fd4d840.png?0.5726120024407897)  
   
 《使用個案圖》是系統分析時期的重點，雖然和物件導向技術沒有密切關係，但是卻能表達使用者與系統的互動關係，可以說是最上層的分析圖。
   
@@ -181,7 +181,7 @@ UML 的使用個案圖，和 User Story 類似卻又有些不同，上述的 Use
   
   
 
-![](https://cccbook.github.io/sejs/docs/assets/291df12dfe069ae5fdaded0b59fd4d841.png?0.3958586441747163)  
+![](https://cccbook.github.io/sejs/docs/assets/291df12dfe069ae5fdaded0b59fd4d841.png?0.10024644040174291)  
   
 《使用個案圖》完成之後，就可以進一步深入更詳細的《使用個案描述》，
   
@@ -272,12 +272,11 @@ UML 的使用個案圖，和 User Story 類似卻又有些不同，上述的 Use
   * https://shd101wyy.github.io/markdown-preview-enhanced/#/zh-tw/ebook
   
   
-### 練習 2 -- iChat 系統分析
+### 練習 2 -- 經典網誌系統的分析 (下一版)
   
   
-0. 請設計一個聊天系統 iChat
-1. 請寫出 iChat 的使用個案，並畫出使用個案圖。
-2. 請根據 usecase 繪出 iChat 的循序圖 ...
-3. 請寫出或繪出 iChat 的類別圖 (有幾個類別，分別有哪些函數)
-4. 請設計出 iChat 的使用者介面，搭配 usecase 與 sequence diagram. 
+1. 請寫出 網誌系統的 User Story ，並畫出使用個案圖 (Use Case)。
+2. 請根據前一項更詳細的繪出其循序圖 ...
+3. 請寫出或繪出該系統的類別圖 (有幾個類別，分別有哪些函數)
+4. 請設計出該系統的使用者介面，搭配 usecase 與 sequence diagram. 
   
