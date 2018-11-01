@@ -171,13 +171,7 @@ UML 的使用個案圖，和 User Story 類似卻又有些不同，上述的 Use
   
   
 
-```
-Error: ImageMagick is required to be installed to convert svg to png.
-Error: Command failed: convert C:\Users\user\AppData\Local\Temp\mume-svg118101-6848-9ii7m4.9anq.svg D:\course\sejs\docs\assets\d6faad89f84acb96eff9da79e3cb1e620.png
-�ѼƵL�� - D:\course\sejs\docs\assets\d6faad89f84acb96eff9da79e3cb1e620.png
-
-```  
-
+![](https://cccbook.github.io/sejs/docs/assets/291df12dfe069ae5fdaded0b59fd4d840.png?0.9854186219582193)  
   
 《使用個案圖》是系統分析時期的重點，雖然和物件導向技術沒有密切關係，但是卻能表達使用者與系統的互動關係，可以說是最上層的分析圖。
   
@@ -187,13 +181,7 @@ Error: Command failed: convert C:\Users\user\AppData\Local\Temp\mume-svg118101-6
   
   
 
-```
-Error: ImageMagick is required to be installed to convert svg to png.
-Error: Command failed: convert C:\Users\user\AppData\Local\Temp\mume-svg118101-6848-1nygvwy.61bl.svg D:\course\sejs\docs\assets\d6faad89f84acb96eff9da79e3cb1e620.png
-�ѼƵL�� - D:\course\sejs\docs\assets\d6faad89f84acb96eff9da79e3cb1e620.png
-
-```  
-
+![](https://cccbook.github.io/sejs/docs/assets/291df12dfe069ae5fdaded0b59fd4d841.png?0.3958586441747163)  
   
 《使用個案圖》完成之後，就可以進一步深入更詳細的《使用個案描述》，
   

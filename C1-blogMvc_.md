@@ -43,13 +43,7 @@ UML 的使用個案圖，和 Scrum 中的 User Story 用途類似，只是表達
   
   
 
-```
-Error: ImageMagick is required to be installed to convert svg to png.
-Error: Command failed: convert C:\Users\user\AppData\Local\Temp\mume-svg118101-6848-2qdjo2.hs64k.svg D:\course\sejs\docs\assets\e5d6fccb0ca707bb23b55de1d3aedcb50.png
-�ѼƵL�� - D:\course\sejs\docs\assets\e5d6fccb0ca707bb23b55de1d3aedcb50.png
-
-```  
-
+![](https://cccbook.github.io/sejs/docs/assets/6470f1c37e1a52f947d41a40f4b43c900.png?0.06398176100039521)  
   
 ## 設計
   
@@ -73,13 +67,7 @@ BlogMVC 採用經典網站設計方式，也就是全部的資訊都在 Server �
   
   
 
-```
-Error: ImageMagick is required to be installed to convert svg to png.
-Error: Command failed: convert C:\Users\user\AppData\Local\Temp\mume-svg118101-6848-1bf84v6.tb0b.svg D:\course\sejs\docs\assets\e5d6fccb0ca707bb23b55de1d3aedcb50.png
-�ѼƵL�� - D:\course\sejs\docs\assets\e5d6fccb0ca707bb23b55de1d3aedcb50.png
-
-```  
-
+![](https://cccbook.github.io/sejs/docs/assets/6470f1c37e1a52f947d41a40f4b43c901.png?0.9401832050023871)  
   
 ## 循序圖
   
@@ -87,13 +75,7 @@ Error: Command failed: convert C:\Users\user\AppData\Local\Temp\mume-svg118101-6
 類別與函數都確定後，就可以用《循序圖》描述詳細的互動關係。
   
 
-```
-Error: ImageMagick is required to be installed to convert svg to png.
-Error: Command failed: convert C:\Users\user\AppData\Local\Temp\mume-svg118101-6848-yh4sev.plth.svg D:\course\sejs\docs\assets\e5d6fccb0ca707bb23b55de1d3aedcb50.png
-�ѼƵL�� - D:\course\sejs\docs\assets\e5d6fccb0ca707bb23b55de1d3aedcb50.png
-
-```  
-
+![](https://cccbook.github.io/sejs/docs/assets/6470f1c37e1a52f947d41a40f4b43c902.png?0.697147708775808)  
   
 ## BDD 測試
   
@@ -110,13 +92,7 @@ Error: Command failed: convert C:\Users\user\AppData\Local\Temp\mume-svg118101-6
 若使用 UML 當中的《循序圖》(Sequence Diagram) 描述該案例，則可繪製出下列的《測試案例循序圖》：
   
 
-```
-Error: ImageMagick is required to be installed to convert svg to png.
-Error: Command failed: convert C:\Users\user\AppData\Local\Temp\mume-svg118101-6848-jd7191.e7kv.svg D:\course\sejs\docs\assets\e5d6fccb0ca707bb23b55de1d3aedcb50.png
-�ѼƵL�� - D:\course\sejs\docs\assets\e5d6fccb0ca707bb23b55de1d3aedcb50.png
-
-```  
-
+![](https://cccbook.github.io/sejs/docs/assets/6470f1c37e1a52f947d41a40f4b43c903.png?0.46722557815011245)  
   
 透過這樣的分析，要寫出測試程式 test.js 就容易了。
   

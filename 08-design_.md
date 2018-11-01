@@ -105,13 +105,7 @@ http://plantuml.com/class-diagram
   
   
 
-```
-Error: ImageMagick is required to be installed to convert svg to png.
-Error: Command failed: convert C:\Users\user\AppData\Local\Temp\mume-svg118101-6848-ylxa8l.mvy7l.svg D:\course\sejs\docs\assets\75714fd528d14700afcfd2e2f0756b720.png
-�ѼƵL�� - D:\course\sejs\docs\assets\75714fd528d14700afcfd2e2f0756b720.png
-
-```  
-
+![](https://cccbook.github.io/sejs/docs/assets/e8b89d160a13cd4f3a07d09bda637e250.png?0.7458406492837499)  
   
 ## 循序圖 -- 表達互動流程
   
@@ -123,13 +117,7 @@ http://plantuml.com/sequence-diagram
   
   
 
-```
-Error: ImageMagick is required to be installed to convert svg to png.
-Error: Command failed: convert C:\Users\user\AppData\Local\Temp\mume-svg118101-6848-1tdoydp.dj62.svg D:\course\sejs\docs\assets\75714fd528d14700afcfd2e2f0756b720.png
-�ѼƵL�� - D:\course\sejs\docs\assets\75714fd528d14700afcfd2e2f0756b720.png
-
-```  
-
+![](https://cccbook.github.io/sejs/docs/assets/e8b89d160a13cd4f3a07d09bda637e251.png?0.036026327841197414)  
   
 ## 活動圖 -- 表達流程安排
   
@@ -143,37 +131,19 @@ UML 裡的《活動圖》(Activity Diagram) 其實就是《流程圖》，《活
   
   
 
-```
-Error: ImageMagick is required to be installed to convert svg to png.
-Error: Command failed: convert C:\Users\user\AppData\Local\Temp\mume-svg118101-6848-q1lfok.7bna.svg D:\course\sejs\docs\assets\75714fd528d14700afcfd2e2f0756b720.png
-�ѼƵL�� - D:\course\sejs\docs\assets\75714fd528d14700afcfd2e2f0756b720.png
-
-```  
-
+![](https://cccbook.github.io/sejs/docs/assets/e8b89d160a13cd4f3a07d09bda637e252.png?0.06171389911725944)  
   
 活動圖也可以表達《並行處理》，以下是個範例：
   
 
-```
-Error: ImageMagick is required to be installed to convert svg to png.
-Error: Command failed: convert C:\Users\user\AppData\Local\Temp\mume-svg118101-6848-1vlcu86.yhu6.svg D:\course\sejs\docs\assets\75714fd528d14700afcfd2e2f0756b720.png
-�ѼƵL�� - D:\course\sejs\docs\assets\75714fd528d14700afcfd2e2f0756b720.png
-
-```  
-
+![](https://cccbook.github.io/sejs/docs/assets/e8b89d160a13cd4f3a07d09bda637e253.png?0.2133024866302604)  
   
 最後，我們用 WebPos 系統中一個比較複雜的實際案例，來展示活動圖與演算法之間的關係。
   
 個案：WebPos 連續選取商品後下訂單
   
 
-```
-Error: ImageMagick is required to be installed to convert svg to png.
-Error: Command failed: convert C:\Users\user\AppData\Local\Temp\mume-svg118101-6848-1y3n972.z1dp.svg D:\course\sejs\docs\assets\75714fd528d14700afcfd2e2f0756b720.png
-�ѼƵL�� - D:\course\sejs\docs\assets\75714fd528d14700afcfd2e2f0756b720.png
-
-```  
-
+![](https://cccbook.github.io/sejs/docs/assets/e8b89d160a13cd4f3a07d09bda637e254.png?0.6950283160575459)  
   
 其實、活動圖與演算法只是表現形式不同而已，上圖在 PlantUML 中的語法如下，您是否會覺得這根本就是一個演算法呢？
   
@@ -211,24 +181,12 @@ end
   
   
 
-```
-Error: ImageMagick is required to be installed to convert svg to png.
-Error: Command failed: convert C:\Users\user\AppData\Local\Temp\mume-svg118101-6848-gc8m1s.sgevt.svg D:\course\sejs\docs\assets\75714fd528d14700afcfd2e2f0756b720.png
-�ѼƵL�� - D:\course\sejs\docs\assets\75714fd528d14700afcfd2e2f0756b720.png
-
-```  
-
+![](https://cccbook.github.io/sejs/docs/assets/e8b89d160a13cd4f3a07d09bda637e255.png?0.5938319334784457)  
   
 以下是有合成狀態的狀態圖。
   
 
-```
-Error: ImageMagick is required to be installed to convert svg to png.
-Error: Command failed: convert C:\Users\user\AppData\Local\Temp\mume-svg118101-6848-4os5o0.mxl16.svg D:\course\sejs\docs\assets\75714fd528d14700afcfd2e2f0756b720.png
-�ѼƵL�� - D:\course\sejs\docs\assets\75714fd528d14700afcfd2e2f0756b720.png
-
-```  
-
+![](https://cccbook.github.io/sejs/docs/assets/e8b89d160a13cd4f3a07d09bda637e256.png?0.4866043082668796)  
   
 ## 實體關係圖 -- 關聯式資料庫專用
   
@@ -238,24 +196,12 @@ Error: Command failed: convert C:\Users\user\AppData\Local\Temp\mume-svg118101-6
 關係的圖示符號：https://github.com/plantuml/plantuml/pull/31
   
 
-```
-Error: ImageMagick is required to be installed to convert svg to png.
-Error: Command failed: convert C:\Users\user\AppData\Local\Temp\mume-svg118101-6848-t9eneu.8blgc.svg D:\course\sejs\docs\assets\75714fd528d14700afcfd2e2f0756b720.png
-�ѼƵL�� - D:\course\sejs\docs\assets\75714fd528d14700afcfd2e2f0756b720.png
-
-```  
-
+![](https://cccbook.github.io/sejs/docs/assets/e8b89d160a13cd4f3a07d09bda637e257.png?0.019488559625354007)  
   
 更完整的範例 : https://gist.github.com/QuantumGhost/0955a45383a0b6c0bc24f9654b3cb561
   
 
-```
-Error: ImageMagick is required to be installed to convert svg to png.
-Error: Command failed: convert C:\Users\user\AppData\Local\Temp\mume-svg118101-6848-1feg5a3.w8b6.svg D:\course\sejs\docs\assets\75714fd528d14700afcfd2e2f0756b720.png
-�ѼƵL�� - D:\course\sejs\docs\assets\75714fd528d14700afcfd2e2f0756b720.png
-
-```  
-
+![](https://cccbook.github.io/sejs/docs/assets/e8b89d160a13cd4f3a07d09bda637e258.png?0.8759058429941631)  
   
 ## 介面設計
   

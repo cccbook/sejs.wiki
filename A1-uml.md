@@ -128,3 +128,24 @@ end fork
 
 這樣就可以將檔案存回 github/wiki 並且能成功地顯示圖片。
 
+### 問題
+
+Save to Markdown 時會出現下列訊息:
+
+
+Error: ImageMagick is required to be installed to convert svg to png.
+Error: Command failed: convert C:\Users\user\AppData\Local\Temp\mume-svg118101-892-1lp46he.gyxnf.svg D:\course\sejs\docs\assets\d6faad89f84acb96eff9da79e3cb1e620.png
+�ѼƵL�� - D:\course\sejs\docs\assets\d6faad89f84acb96eff9da79e3cb1e620.png
+
+結果發現 convert 指令後來被取代掉了，而且 windows 裏的 convert 是 FAT => NTFS 的用途。
+
+參考:
+
+1. https://www.imagemagick.org/discourse-server/viewtopic.php?t=29582
+2. http://www.imagemagick.org/Usage/windows/#convert_issue
+
+這樣就沒辦法在 windows 裏正確使用 save markdown 的功能了。
+
+以上問題是因為灌錯 markdown preview enhanced 了，要用 json roger 的這個版本 https://github.com/shd101wyy/vscode-markdown-preview-enhanced/releases
+
+不能用 yiyi Wang 的版本。

@@ -89,13 +89,7 @@ BlogMVC 這樣的《簡易網誌系統》，若寫成 [RESTful](https://zh.wikip
 若使用 UML 當中的《循序圖》(Sequence Diagram) 描述該案例，則可繪製出下列循序圖：
   
 
-```
-Error: ImageMagick is required to be installed to convert svg to png.
-Error: Command failed: convert C:\Users\user\AppData\Local\Temp\mume-svg118101-6848-13vcn5g.d4hbg.svg D:\course\sejs\docs\assets\63ec38b4bb4e9ff32f7c2c9dceb49ac20.png
-�ѼƵL�� - D:\course\sejs\docs\assets\63ec38b4bb4e9ff32f7c2c9dceb49ac20.png
-
-```  
-
+![](https://cccbook.github.io/sejs/docs/assets/94f0adf3e963b0f96a5b268f39e46e0a0.png?0.6542936391649501)  
   
 ### BlogMVC 測試程式
   
