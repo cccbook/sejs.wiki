@@ -1,3 +1,9 @@
+---
+ebook:
+  title: 軟體工程 -- 以 node.js 為例
+  authors: 陳鍾誠
+---
+
 @import "01-preface.md"
 @import "02-test.md"
 @import "03-npm.md"
@@ -12,7 +18,6 @@
 @import "A1-uml.md"
 @import "A2-designPattern.md"
 @import "A3-refactor.md"
-@import "C1-blog.md"
-@import "C1.1-blogMvc.md"
-@import "C1.1-blogAjax.md"
-@import "C2-WebPos.md"
+@import "C1-blogMvc.md"
+@import "C2-blogAjax.md"
+@import "C3-WebPos.md"

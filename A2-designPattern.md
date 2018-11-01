@@ -269,7 +269,7 @@ class Q {
 
 開啟 myquery.html 會看到下列情況：
 
-![](D:\course\sejs\docs\img\myquery.png)
+![](https://cccbook.github.io/sejs/docs/img/myquery.png)
 
 這是 myquery.html 中下列程式的作用：
 

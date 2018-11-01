@@ -291,10 +291,9 @@ note right of 登入 : 第一版不支援\nFacebook\nGoogle\n登入
   * https://shd101wyy.github.io/markdown-preview-enhanced/#/zh-tw/ebook
 
 
-### 練習 2 -- iChat 系統分析
+### 練習 2 -- 經典網誌系統的分析 (下一版)
 
-0. 請設計一個聊天系統 iChat
-1. 請寫出 iChat 的使用個案，並畫出使用個案圖。
-2. 請根據 usecase 繪出 iChat 的循序圖 ...
-3. 請寫出或繪出 iChat 的類別圖 (有幾個類別，分別有哪些函數)
-4. 請設計出 iChat 的使用者介面，搭配 usecase 與 sequence diagram. 
+1. 請寫出 網誌系統的 User Story ，並畫出使用個案圖 (Use Case)。
+2. 請根據前一項更詳細的繪出其循序圖 ...
+3. 請寫出或繪出該系統的類別圖 (有幾個類別，分別有哪些函數)
+4. 請設計出該系統的使用者介面，搭配 usecase 與 sequence diagram. 
