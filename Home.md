@@ -19,5 +19,5 @@
 
 ## 案例
 1. [經典網誌系統](C1-blogMvc_)
-2. [AJAX網誌](C2-blogAjax_)
+2. [AJAX網誌](C2-blogAjax)
 3. [WebPos系統](C3-WebPos_)
