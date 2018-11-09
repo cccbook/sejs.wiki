@@ -87,6 +87,8 @@ if (!module.parent) {
 
 ## 前端: index.html
 
+* https://github.com/cccbook/sejs/blob/master/project/blogAjax/public/index.html
+
 ```html
 <html>
   <head>
@@ -152,7 +154,9 @@ if (!module.parent) {
 
 ## 前端： main.js
 
-前端本身就採用 MVC 架構：
+前端本身就採用 MVC 架構，程式碼如下：
+
+* https://github.com/cccbook/sejs/blob/master/project/blogAjax/public/main.js
 
 ```js
 const blog = {
@@ -356,6 +360,8 @@ create:save=> { title: 'aaa',
 由於 Puppeteer 包含了一整個瀏覽器在裡面，啟動和執行速度都比較慢，因此在測試時會被 mocha 誤認為當機超時，所以必須要加入 --timeout 參數，才不會因測試太久而導致失敗！
 
 所以我們在 package.json 裏的測試指令是： mocha --timeout 100000，完整的 package.json 如下所示：
+
+* https://github.com/cccbook/sejs/blob/master/project/blogAjax/package.json
 
 ```json
 {
