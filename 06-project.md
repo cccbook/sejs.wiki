@@ -146,7 +146,10 @@ V 模式應該算是《瀑布模式》的一種《精細化作法》，把由上
 
 上圖將參與人員分為《產品負責人 Product Owner、開發團隊 Development Team 與 Scrum Master》等角色，其中 Scrum Master 的角色最難理解，您可以參考下文：
 
-> 進階閱讀： [解惑 Scrum 系列一：什么是 Scrum Master？](https://blog.teambition.com/blog/agile-tool/scrum-one-scrum-master/)
+> 進階閱讀：
+>  
+> 1. [解惑 Scrum 系列一：什么是 Scrum Master？](https://blog.teambition.com/blog/agile-tool/scrum-one-scrum-master/)
+> 2. [吳軍談敏捷開發](https://www.facebook.com/groups/179345672472/permalink/10156063840087473/)
 
 Scrum Master 是 Scrum 教練和團隊帶頭人，確保團隊合理的運作Scrum，並幫助團隊掃除實施中的障礙；
 
