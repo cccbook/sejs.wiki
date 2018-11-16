@@ -62,3 +62,117 @@ PaaS : Google Cloud Platform, Azure, Amazon, Heroku （廠商提供 API 的雲�
     * husky --
 -->
   
+1. 使用 ngrok 提供外網服務
+
+```
+$ node server.js
+Server run at http://localhost:3000
+  <-- GET /
+  --> GET / 200 27ms 1.13kb
+  <-- GET /favicon.ico
+  --> GET /favicon.ico 404 1ms -
+  <-- GET /post/new
+  --> GET /post/new 200 1ms 1.25kb
+  <-- POST /post
+  --> POST /post 302 61ms 33b
+  <-- GET /
+  --> GET / 200 1ms 1.22kb
+  <-- GET /post/new
+  --> GET /post/new 200 1ms 1.25kb
+  <-- POST /post
+  --> POST /post 302 1ms 33b
+  <-- GET /
+  --> GET / 200 1ms 1.31kb
+  <-- GET /post/0
+  --> GET /post/0 200 1ms 1kb
+```
+
+另一個 terminal 
+
+```
+$ ngrok http 3000
+ngrok by @inconshreveable                             (Ctrl+C to quit)
+
+Session Status                online
+Session Expires               7 hours, 57 minutes
+Version                       2.2.8
+Region                        United States (us)
+Web Interface                 http://127.0.0.1:4040
+Forwarding                    http://a20b4040.ngrok.io -> localhost:30
+Forwarding                    https://a20b4040.ngrok.io -> localhost:3
+
+Connections                   ttl     opn     rt1     rt5     p50
+                              1       0       0.00    0.00    21.07
+```
+
+2. 使用 pm2 進行永續服務
+
+```
+$ ngrok http 3000
+$ pm2 start server.js
+
+                        -------------
+
+__/\\\\\\\\\\\\\____/\\\\____________/\\\\____/\\\\\\\\\_____
+ _\/\\\/////////\\\_\/\\\\\\________/\\\\\\__/\\\///////\\\___
+  _\/\\\_______\/\\\_\/\\\//\\\____/\\\//\\\_\///______\//\\\__
+   _\/\\\\\\\\\\\\\/__\/\\\\///\\\/\\\/_\/\\\___________/\\\/___
+    _\/\\\/////////____\/\\\__\///\\\/___\/\\\________/\\\//_____
+     _\/\\\_____________\/\\\____\///_____\/\\\_____/\\\//________
+      _\/\\\_____________\/\\\_____________\/\\\___/\\\/___________
+       _\/\\\_____________\/\\\_____________\/\\\__/\\\\\\\\\\\\\\\_
+        _\///______________\///______________\///__\///////////////__
+
+
+                          Runtime Edition
+
+        PM2 is a Production Process Manager for Node.js applications
+                     with a built-in Load Balancer.
+
+                Start and Daemonize any application:
+                $ pm2 start app.js
+
+                Load Balance 4 instances of api.js:
+                $ pm2 start api.js -i 4
+
+                Monitor in production:
+                $ pm2 monitor
+
+                Make pm2 auto-boot at server restart:
+                $ pm2 startup
+
+                To go further checkout:
+                http://pm2.io/
+
+
+                        -------------
+
+[PM2] Spawning PM2 daemon with pm2_home=/Users/csienqu/.pm2
+[PM2] PM2 Successfully daemonized
+[PM2] Starting /Users/csienqu/Desktop/ccc/sejs/project/blogMvc/server.js in fork_mode (1 instance)
+[PM2] Done.
+┌────────┬────┬───────┬────────┬────────┬─────┬────────┬───────────┐
+│ Name   │ id │ mode  │ status │ ↺      │ cpu │ memory │
+├────────┼────┼───────┼────────┼────────┼─────┼────────┼───────────┤
+│ server │ 0  │ 0.0.1 │ fork   │ online │ 0   │ 0%     │ 16.7 MB   │
+└────────┴────┴───────┴────────┴────────┴─────┴────────┴───────────┘
+ Use `pm2 show <id|name>` to get more details about an app
+```
+
+另一個 terminal 
+
+```
+ngrok by @inconshreveable                             (Ctrl+C to quit)
+
+Session Status                online
+Session Expires               7 hours, 59 minutes
+Version                       2.2.8
+Region                        United States (us)
+Web Interface                 http://127.0.0.1:4040
+Forwarding                    http://ca5dd781.ngrok.io -> localhost:30
+Forwarding                    https://ca5dd781.ngrok.io -> localhost:3
+
+Connections                   ttl     opn     rt1     rt5     p50
+                              0       0       0.00    0.00    0.00
+```
+
