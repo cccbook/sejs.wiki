@@ -92,6 +92,8 @@ Server run at http://localhost:3000
 另一個 terminal 
 
 ```
+$ brew cask install ngrok
+...
 $ ngrok http 3000
 ngrok by @inconshreveable                             (Ctrl+C to quit)
 
@@ -110,7 +112,10 @@ Connections                   ttl     opn     rt1     rt5     p50
 2. 使用 pm2 進行永續服務
 
 ```
+$ npm i -g pm2
+...
 $ ngrok http 3000
+...
 $ pm2 start server.js
 
                         -------------
