@@ -169,7 +169,7 @@ __/\\\\\\\\\\\\\____/\\\\____________/\\\\____/\\\\\\\\\_____
 另一個 terminal 
 
 ```
-$ ngrok http -auth="ccckmit:1234567" 3000
+$ ngrok http 3000
 ngrok by @inconshreveable                             (Ctrl+C to quit)
 
 Session Status                online
