@@ -92,7 +92,7 @@ Server run at http://localhost:3000
 另一個 terminal 
 
 ```
-$ brew cask install ngrok
+$ brew cask install ngrok // windows 請由 https://ngrok.com/download 下載
 ...
 $ ngrok http 3000
 ngrok by @inconshreveable                             (Ctrl+C to quit)
