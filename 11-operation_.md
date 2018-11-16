@@ -178,3 +178,9 @@ Connections                   ttl     opn     rt1     rt5     p50
                               0       0       0.00    0.00    0.00
 ```
 
+3. 選定佈署平台並開啟虛擬主機 
+    * ex: DigitalOcean (從這裡開始需要花錢，DigitalOcean 最便宜一個月 $5 美元）
+4. 第一次佈署上去
+    * 使用 git + pm2
+5. 加上 SSL
+    * 使用 nginx + Let's Encrypt 
