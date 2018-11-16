@@ -31,8 +31,8 @@ UML 的佈署圖符號主要有下列圖示：
 
 用『雲端平台』架站大致上可以區分為 IaaS, PaaS 兩種，（SaaS 是用人家寫好的軟體，而不是自己架）。
 
-IaaS : Linode, DigitalOcean, Vultr (虛擬私有主機)
-PaaS : Google Cloud Platform, Azure, Amazon, Heroku （廠商提供 API 的雲端平台）
+* IaaS : Linode, DigitalOcean, Vultr (虛擬私有主機)
+* PaaS : Google Cloud Platform, Azure, Amazon, Heroku （廠商提供 API 的雲端平台）
   
 ## 佈署環境
   
