@@ -44,12 +44,6 @@ PaaS : Google Cloud Platform, Azure, Amazon, Heroku （廠商提供 API 的雲�
 
 另外由於 Node.js 程式可能會當掉，我們可以使用 PM2 或 Forever 這樣的套件，讓程式在當掉之後自動重啟，讓程式能永久運行。
   
-## 自動佈署
-  
-  
-Jenkins : 
-Husky : 
-
 ## 練習 -- blogMVC 系統佈署
 
 1. 使用 ngrok 提供外網服務
@@ -60,9 +54,11 @@ Husky :
     * 使用 git + pm2
 5. 加上 SSL
     * 使用 nginx + Let's Encrypt
+
+<!--
 6. 學習使用 DevOps 的方法
     * CI -- 持續整合測試
     * githook -- 
     * husky --
- 
+-->
   
