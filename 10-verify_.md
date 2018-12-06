@@ -332,4 +332,7 @@ create:save=> { title: 'aaa',
 4. 請用 mocha + puppeteer 測試 blogAjax 範例
     * mocha test.js
   
+## 參考文獻
+
+* [微軟推出用 #Golang 寫的 #開源、#跨平台 網路效能評估工具：#Ethr](https://www.facebook.com/will.fans/posts/2404119039617226?__xts__%5B0%5D=68.ARDvy5JfUq0dNlxKWKk_McS8h74gmwKlowqxhf1VESlhHivx365IUjgxq3yM1CQH-BVuVB7OtQwg_Ml5T8wQUtdo-4Ghuo5zzRg638AckfwMgQH2UEiaYKbj78cX5Zk-YYBxxeuZlQxTA5ApOOBh4akk6ROYGRiG9eNGHgd_pskywPo3d_TBm2aRHz55I8w_-00jYaAKRW5snUR2MInuDG8ph6FPvmeaalmLTg8hrNxH4n3Jdu-6GTtuuahlNs9aKJ6l_7mGQRdDdBtILvTfCrp1ddLgbZF-P8rJjw84oda1z88eAwjAZVReNnFx_wA0OvszjpWV7dHpJF8Dy6CS2y3wrqwBZpa_USFkoXkfZA5mtEjc_q3dDoo&__tn__=-R)
   
