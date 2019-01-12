@@ -362,4 +362,6 @@ TDD 的內涵，除了《先寫測試再寫程式》之外，其實可以用以�
 做完上述練習，您應該已經學會《單元測試、TDD/BDD》這些技能了，下一章我的重點將會是學習發佈《npm 套件》給別人用的能力！
 
 
+## 參考文獻
 
+* [Node.js & JavaScript Testing Best Practices](https://medium.com/@me_37286/yoni-goldberg-javascript-nodejs-testing-best-practices-2b98924c9347)
