@@ -15,7 +15,8 @@
 ## 附錄
 1. [UML 圖形建模](A1-uml_)
 2. [JavaScript 的設計模式](A2-designPattern)
-<!-- 3. [Refactor 代碼重構](A3-refactor) -->
+3. [Refactor 代碼重構](A3-refactor)
+4. [進階參考](reference)
 
 ## 案例
 1. [經典網誌系統](C1-blogMvc_)
